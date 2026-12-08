@@ -11,7 +11,7 @@ SHORT = {'CVLab-KM': 'CV Lab (이경무)', 'CVLab-BH': 'CV Lab (한보형)', 'MR
          'RobotLearning': 'Scalable Robot Learning Lab', 'BI': 'Biointelligence Lab', 'CompSec': 'Computer Security Lab', 'AFDS': 'AFDS Lab'}
 NAMEFIX = {}
 FOCUSFIX = {}
-NO_PUBS = {'PQE': 'dblp에 2024–26 기록 없음 (광전자 소자 분야)'}
+NO_PUBS = {'PQE': 'dblp 미등재 분야(광자·양자 공학)라 연구실 홈페이지 논문 목록 기준으로 셌어요'}
 INTERN_HITS = {}
 INTERN_CALC = set()
 PIDS = json.load(open('pids.json'))
