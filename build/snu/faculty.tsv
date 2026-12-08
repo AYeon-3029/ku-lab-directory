@@ -1,0 +1,94 @@
+#id	ko	en	dept	labname	url	area
+DataMining	강유	U Kang	CSE	데이터 마이닝 연구실	http://datalab.snu.ac.kr/~ukang	딥러닝, 기계 학습, 그래프·텐서 분석, 추천 시스템, 금융 AI
+MIPAL	곽노준	Nojun Kwak	CSE	MIPAL	https://mipal.snu.ac.kr/	기계학습, 패턴인식, 컴퓨터 비전
+CCLab	권가진	Gahgene Gweon	CSE	CCLab	https://cclab.snu.ac.kr/	HCI, 협업·학습 지원 시스템
+MMLab	권태경	Taekyoung Kwon	CSE	인터넷 융합 및 보안 연구실	http://mmlab.snu.ac.kr/~tk/	무선 네트워크, 네트워크 보안
+VisionLab	김건희	Gunhee Kim	CSE	시각 및 학습 연구실	http://vision.snu.ac.kr/	컴퓨터 비전, 기계학습, 자연어 처리
+BHI	김선	Sun Kim	CSE	생물정보 및 생명정보 연구실	http://biohealth.snu.ac.kr	생물정보학, 바이오 AI
+CARES	김지홍	Jihong Kim	CSE	임베디드 시스템 연구실	http://cares.snu.ac.kr	플래시 메모리 시스템, 임베디드 시스템 최적화
+CSL	김진수	Jin-Soo Kim	CSE	시스템 소프트웨어 및 구조 연구실	http://csl.snu.ac.kr/	운영체제, 스토리지 시스템, 병렬·분산 컴퓨팅
+PQE	김창순	Changsoon Kim	CSE	김창순 교수 연구실	https://ckim3h.github.io/pqe/	광전자 소자, 디스플레이
+QuantumLab	김태현	Taehyun Kim	CSE	양자정보 및 양자컴퓨팅 연구실	https://cse.snu.ac.kr/ko/people/faculty/7	양자 암호, 양자 알고리즘, 양자 컴퓨터 시스템
+MetaPerception	민하오 추이(최민호)	Minhao Cui	CSE	메타 인지 연구실	https://minhaocui.github.io	무선 센싱, 미래 무선통신, HCI, 사이버물리 시스템
+TNet	박경수	KyoungSoo Park	CSE	T-네트워킹 연구실	https://tnet.snu.ac.kr/	고성능 네트워크 시스템, AI 시스템 지원, 분산 시스템
+VGI	박재식	Jaesik Park	CSE	시각 및 기하지능 연구실	https://jaesik.info	컴퓨터 비전, 기계학습, 그래픽스, 로보틱스
+HCC	서봉원	Bongwon Suh	CSE	HCC Lab	https://hcc.snu.ac.kr	HCI, 소셜 컴퓨팅
+HCIL	서진욱	Jinwook Seo	CSE	휴먼-컴퓨터 인터액션 연구실	http://hcil.snu.ac.kr/	HCI, 정보 시각화, 사용자 인터페이스
+CryptoLab	송용수	Yongsoo Song	CSE	암호 및 프라이버시 연구실	https://yongsoosong.github.io/	암호학, 개인정보 보호, 보안
+MLLab	송현오	Hyun Oh Song	CSE	머신러닝 연구실	https://mllab.snu.ac.kr/hyunoh/	머신러닝, 최적화, 표현 학습
+SCALE	안정호	Jung Ho Ahn	CSE	안정호 교수 연구실	https://geniajh.github.io/	컴퓨터 구조, 메모리 시스템, 암호 가속
+DCSLab	엄현상	Hyeonsang Eom	CSE	분산시스템 연구실	https://dcslab.snu.ac.kr/hseom	운영체제·스토리지, 분산 데이터 처리
+CSAP	에거 버나드	Bernhard Egger	CSE	컴퓨터 시스템 및 플랫폼 연구실	http://csap.snu.ac.kr/bernhard	임베디드 아키텍처·OS·컴파일러, 이기종 멀티코어
+IMLab	원정담	Jungdam Won	CSE	지능형 동작 연구실	https://sites.google.com/view/jungdam	컴퓨터 그래픽스, 머신러닝, 동작 합성, 로보틱스
+CMALab	유승주	Sungjoo Yoo	CSE	컴퓨팅 메모리 구조 연구실	http://cmalab.snu.ac.kr/	메모리 아키텍처, AI 하드웨어·소프트웨어
+PILab	유영재	Youngjae Yu	CSE	언어 인지 및 피지컬 지능 연구실	https://pi.snu.ac.kr/	자연어 처리, 멀티모달 추론, 피지컬 AI
+DataAI	유재민	Jaemin Yoo	CSE	데이터 인공지능 연구실	https://jaeminyoo.github.io/	데이터 중심 AI, 그래프 신경망, 시계열, 추천
+ROPAS	이광근	Kwangkeun Yi	CSE	프로그래밍 연구실	http://ropas.snu.ac.kr/~kwang/	정적 프로그램 분석, 프로그래밍 언어
+MARG	이교구	Kyogu Lee	CSE	MARG	https://marg.snu.ac.kr/	음악·오디오 AI, 음성 신호처리
+IDS	이상구	Sang-goo Lee	CSE	지능형 데이터 시스템 연구실	http://ids.snu.ac.kr/	데이터베이스, 추천·개인화, NLP
+HCS	이영기	Youngki Lee	CSE	인간 중심 컴퓨터 시스템 연구실	http://youngkilee.blogspot.com/	온디바이스 AI, AR/VR 시스템, 인터랙티브 AI
+RobotLearning	이영운	Youngwoon Lee	CSE	범용 로봇학습 연구실	https://cse.snu.ac.kr/ko/people/faculty/235	로봇 러닝, 강화학습
+DRL	이원종	Wonjong Rhee	CSE	DRL	https://drl.snu.ac.kr/	딥러닝, 표현 학습
+ARC	이재욱	Jae W. Lee	CSE	아키텍처 및 코드 최적화 연구실	https://iamjaelee.github.io/www/	컴퓨터 구조, 병렬 프로그래밍, 컴파일러, 보안
+Thunder	이재진	Jaejin Lee	CSE,GSDS	천둥 연구실	https://thunder.snu.ac.kr/	이기종 컴퓨팅 프로그래밍 시스템, LLM·AI 시스템
+MRL	이제희	Jehee Lee	CSE	운동 연구실	http://mrl.snu.ac.kr/~jehee/	Physical AI, 인체 모델링, 캐릭터 애니메이션
+UXLab	이중식	Joongseek Lee	CSE	UX Lab	https://ux.snu.ac.kr/	UX 디자인, HCI
+RUBIS	이창건	Chang-Gun Lee	CSE	실시간 유비쿼터스 시스템 연구실	http://rubis.snu.ac.kr/~cglee	실시간·임베디드 시스템, 자율주행 시스템
+BI	장병탁	Byoung-Tak Zhang	CSE	바이오지능 연구실	http://bi.snu.ac.kr/~btzhang/	인지 AI, 기계학습, 로보틱스
+SPL	전병곤	Byung-Gon Chun	CSE	소프트웨어 플랫폼 연구실	https://bgchun.github.io/	머신러닝 시스템, 분산 시스템
+SRSL	정대룡	Dae R. Jeong	CSE	시스템 보안 연구실	https://cse.snu.ac.kr/ko/people/faculty/179	취약점 자동 탐지, 시스템 보안
+VCL	주한별	Hanbyul Joo	CSE	비주얼 컴퓨팅 연구실	https://jhugestar.github.io/	컴퓨터 비전, 그래픽스, 3D 인간 모델링
+RealityLab	최수연	Suyeon Choi	CSE	리얼리티 연구실	https://choisuyeon.github.io	계산 영상, 홀로그래피·디스플레이
+AFDS	췐링 판(범성림)	Chenglin Fan	CSE	Algorithmic Foundations of Data Science Lab	https://sites.google.com/site/chenglinfanresearch/	알고리즘 이론, 계산 기하
+CAP	하순회	Soonhoi Ha	CSE	통합설계 및 병렬 처리 연구실	http://peace.snu.ac.kr/sha/	HW/SW 통합설계, 임베디드 시스템
+SF	허충길	Chung-Kil Hur	CSE	소프트웨어 원리 연구실	http://sf.snu.ac.kr/gil.hur	소프트웨어 검증, 메모리 동시성 모델
+LDI	황승원	Seung-won Hwang	CSE	언어 및 데이터지능 연구실	https://seungwonh.github.io/	자연어 처리, 데이터 지능
+KahngLab	강민석	Minsuk Kahng	GSDS	강민석 교수 연구실	https://minsuk.com/	Human-AI 상호작용, 책임 있는 AI, 데이터 시각화
+LAAL	김태섭	Taesup Kim	GSDS	LAAL	https://www.snu-laal.com/	기계학습, 딥러닝
+AIoT	김형신	Hyung-Sin Kim	GSDS	AIoT Lab	https://aiot.snu.ac.kr/	Physical AI, 효율적 AI, 헬스케어
+HPark	박현우	Hyunwoo Park	GSDS	박현우 교수 연구실	https://hyunwoopark.com/	비즈니스 애널리틱스, 네트워크 과학, 데이터 시각화
+CODELab	성효진	Hyojin Sung	GSDS	CODE Lab	https://codelab.snu.ac.kr/	데이터 기반 시스템 설계, AI 가속기 컴파일러·런타임
+MinOh	오민환	Min-hwan Oh	GSDS	오민환 교수 연구실	https://minoh.io/	강화학습, 통계적 기계학습
+SWLee	이상원	Sang-Won Lee	GSDS	이상원 교수 연구실	https://swlee69.github.io/	ML·데이터과학을 위한 데이터베이스 기술
+SHLee	이상학	Sanghack Lee	GSDS	이상학 교수 연구실	https://www.sanghacklee.me/	인과추론, 기계학습
+LeeLabSG	이승근	Seunggeun Lee	GSDS	통계유전학 연구실	https://www.leelabsg.org/	유전체학, 정밀의학
+SKIML	이재윤	Jay-Yoon Lee	GSDS	SKIML	https://www.skiml.snu.ac.kr/	자연어 처리, 기계학습
+VIPLab	이준석	Joonseok Lee	GSDS	VIP Lab	http://viplab.snu.ac.kr/	기계학습, 컴퓨터 비전, 비디오 이해
+JGJang	장준기	Jun-Gi Jang	GSDS	장준기 교수 연구실	https://jungijang.github.io/	데이터 마이닝, 확장 가능한 데이터 시스템
+DBX	정형수	Hyungsoo Jung	GSDS	DBX Lab	https://dbx.snu.ac.kr/	데이터 레이크하우스 시스템
+YohanJo	조요한	Yohan Jo	GSDS	조요한 교수 연구실	https://yohanjo.github.io/	자연어 처리, 대화 시스템
+MRLGraphics	고형석	Hyeong-Seok Ko	ECE	그래픽스 및 미디어 연구실	http://graphics.snu.ac.kr/~ko	컴퓨터 애니메이션, 디지털 액터
+HILab	김남수	Nam Soo Kim	ECE	Human Interface Lab	http://hi.snu.ac.kr/	인공지능, 음성·음향 신호처리
+3DVision	김영민	Young Min Kim	ECE	3D Vision Lab	https://3d.snu.ac.kr/	3차원 비전
+HPCS	김장우	Jangwoo Kim	ECE	고성능 컴퓨터 시스템 연구실	https://hpcs.snu.ac.kr/~jangwoo	컴퓨터 구조, 시스템 설계
+SNUCAD	김태환	Taewhan Kim	ECE	설계자동화 연구실	https://snucad.snu.ac.kr/~tkim	임베디드 시스템 설계, 설계 자동화
+AIDAS	도재영	Jaeyoung Do	ECE	AIDAS Lab	https://aidas.snu.ac.kr/	생성형 AI, 자연어 처리, AI 시스템, 차세대 메모리
+ALTAIR	문수묵	Soo-Mook Moon	ECE	ALTAIR	https://altair.snu.ac.kr/smoon	컴파일러, 가상머신, 블록체인, 연합학습
+MINDLab	문태섭	Taesup Moon	ECE	MIND Lab	https://mindlab-snu.github.io	적응형 기계학습, 신뢰 가능한 AI
+NetLab	박세웅	Saewoong Bahk	ECE	네트워크 연구실	https://sites.google.com/netlab.snu.ac.kr/netlabhome	네트워크 설계 및 성능 분석
+SoR	백윤흥	Yunheung Paek	ECE	SoR Lab	http://sor.snu.ac.kr	시스템·소프트웨어 보안, 보안 하드웨어, AI 보안
+VILab	서승우	Seung-Woo Seo	ECE	지능형 자동차 연구실	http://vi.snu.ac.kr	지능형 자동차, 정보보안, 로보틱스
+MLSys	서지원	Jiwon Seo	ECE	MLSys Lab	https://mlsys.snu.ac.kr	머신러닝 시스템, LLM 최적화, 빅데이터 시스템
+KDD	심규석	Kyuseok Shim	ECE	데이터마이닝 연구실	http://kdd.snu.ac.kr/~shim	데이터 마이닝, 데이터베이스
+ISL	심병효	Byonghyo Shim	ECE	ISL	https://isl.snu.ac.kr/	이동통신, 딥러닝, 피지컬 AI
+CompArch	심재웅	Jaewoong Sim	ECE	컴퓨터 구조 연구실	https://comparch.snu.ac.kr	컴퓨터 구조 및 시스템
+LDS	양인순	Insoon Yang	ECE	LDS Lab	https://lds-lab.github.io/	학습 및 의사결정 시스템, 제어·최적화
+AISLab	양현종	Hyun Jong Yang	ECE	AIS Lab	https://aislab.snu.ac.kr/	통신 시스템, 분산 학습, 커넥티드 로보틱스
+RLLab	오성회	Songhwai Oh	ECE	로봇학습 연구실	http://rllab.snu.ac.kr	로봇 학습
+AILab	윤성로	Sungroh Yoon	ECE	AI Lab	http://ailab.snu.ac.kr/	Physical AI, 생성형 AI, LLM
+CVLab-KM	이경무	Kyoung Mu Lee	ECE	컴퓨터 비전 연구실	http://cv.snu.ac.kr/kmlee	컴퓨터 비전, 머신러닝, 영상처리
+NXC	이경한	Kyunghan Lee	ECE	NXC Lab	https://nxc.snu.ac.kr	네트워크 시스템, Connected AI, AI-RAN, 6G
+CompSec	이병영	Byoungyoung Lee	ECE	컴퓨터 보안 연구실	https://lifeasageek.github.io/	컴퓨터 보안, 소프트웨어·운영체제 보안
+ARTL	이성욱	Sungwook Lee	ECE	ARTL	https://artl.snu.ac.kr/	무선 통신, 전파 신호처리, 차량용 센서
+CML	이정우	Jungwoo Lee	ECE	CML	http://cml.snu.ac.kr	머신러닝, 통신 이론
+LIST	이종호(B)	Jongho Lee	ECE	LIST	http://list.snu.ac.kr	영상과학, 바이오메디컬 영상 AI
+AISys	이진호	Jinho Lee	ECE	AI 시스템 연구실	https://aisys.snu.ac.kr/	AI 시스템 및 최적화, 컴퓨터 구조
+CAPP	이혁재	Hyuk-Jae Lee	ECE	CAPP Lab	http://capp.snu.ac.kr	컴퓨터 구조, 병렬 처리
+ICL	전세영	Se Young Chun	ECE	ICL	https://icl.snu.ac.kr/	AI 신호처리, 계산 영상, 딥러닝
+MILab	정교민	Kyomin Jung	ECE	MI Lab	http://milab.snu.ac.kr	머신러닝, 딥러닝, 자연어 처리
+ISPL	조남익	Nam Ik Cho	ECE	영상신호처리 연구실	http://ispl.snu.ac.kr	디지털 신호처리, 영상·비디오
+WCISL	최완	Wan Choi	ECE	WCISL	http://wcisl.snu.ac.kr	무선통신, 기계학습, 신호처리, 정보이론
+PPolon	최종현	Jonghyun Choi	ECE	최종현 교수 연구실	https://ppolon.github.io	컴퓨터 비전, 멀티모달 AI, 자연어 처리
+ADR	최준원	Jun Won Choi	ECE	ADR Lab	http://adr.snu.ac.kr	인공지능, 로봇 인지, 자율주행
+CVLab-BH	한보형	Bohyung Han	ECE	컴퓨터 비전 연구실	http://cvlab.snu.ac.kr/~bhhan	컴퓨터 비전, 머신러닝
+Redwood	홍성수	Seongsoo Hong	ECE	실시간 운영체제 연구실	http://redwood.snu.ac.kr/	실시간 시스템, 미들웨어
