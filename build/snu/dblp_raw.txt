@@ -417,14 +417,6 @@ JGJang~2024~j:pvldb~~TUCKET: A Tensor Time Series Data Structure for Efficient a
 JGJang~2024~c:cikm~~Fast and Accurate PARAFAC2 Decomposition for Time Range Queries on Irregular Tensors~Jun-Gi Jang, Yong-chan Park, U Kang~~conf/cikm/JangPK24
 JGJang~2024~c:kdd~~Fast and Accurate Domain Adaptation for Irregular Tensor Decomposition~Junghun Kim, Ka Hyun Park 외 2명~~conf/kdd/KimPJK24
 JGJang~2024~c:kdd~~Compact Decomposition of Irregular Tensors for Data Compression: From Sparse to Dense to High-Order Tensors~Taehyung Kwon, Jihoon Ko 외 3명~~conf/kdd/KwonKJJS24
-DBX=2026|c:cgo||1,2026|c:dasfaa||6
-DBX~2026~c:cgo~~FORTE: Online DataFrame Query Optimizer~Yoonho Choi, Kyoungtae Lee 외 3명~~conf/cgo/ChoiLKJS26
-DBX~2026~c:dasfaa~~Database Systems for Advanced Applications - 31st International Conference, DASFAA 2026, Jeju, South Korea, April 27-30, 2026, Proceedings, ~~~conf/dasfaa/2026-1
-DBX~2026~c:dasfaa~~Database Systems for Advanced Applications - 31st International Conference, DASFAA 2026, Jeju, South Korea, April 27-30, 2026, Proceedings, ~~~conf/dasfaa/2026-2
-DBX~2026~c:dasfaa~~Database Systems for Advanced Applications - 31st International Conference, DASFAA 2026, Jeju, South Korea, April 27-30, 2026, Proceedings, ~~~conf/dasfaa/2026-3
-DBX~2026~c:dasfaa~~Database Systems for Advanced Applications - 31st International Conference, DASFAA 2026, Jeju, South Korea, April 27-30, 2026, Proceedings, ~~~conf/dasfaa/2026-4
-DBX~2026~c:dasfaa~~Database Systems for Advanced Applications - 31st International Conference, DASFAA 2026, Jeju, South Korea, April 27-30, 2026, Proceedings, ~~~conf/dasfaa/2026-5
-DBX~2026~c:dasfaa~~Database Systems for Advanced Applications - 31st International Conference, DASFAA 2026, Jeju, South Korea, April 27-30, 2026, Proceedings, ~~~conf/dasfaa/2026-6
 YohanJo=2026|j:tacl||2,2026|c:acl|F|3,2026|c:acl||2,2026|c:cvpr||1,2026|c:eacl|F|1,2026|c:emnlp||5,2026|c:icde||1,2026|c:iclr||4,2025|c:acl||7,2025|c:acl|F|1,2025|c:cikm||1,2025|c:iclr||1,2025|c:naacl|F|1,2025|c:naacl||2,2024|c:acl|F|1,2024|c:ecai||1,2024|c:emnlp||1,2024|c:naacl|F|1
 YohanJo~2026~j:tacl~~In-N-Out: A Parameter-Level API Graph Dataset for Tool Agents~Seungkyu Lee, Nalim Kim, Yohan Jo~~journals/tacl/LeeKJ26
 YohanJo~2026~j:tacl~~Psychometric Item Validation Using Virtual Respondents with Trait-Response Mediators~Sungjib Lim, Woojung Song 외 2명~~journals/tacl/LimSLJ26
@@ -771,3 +763,12 @@ ADR~2025~c:aaai~~ProtoOcc: Accurate, Efficient 3D Occupancy Prediction Using Dua
 ADR~2025~c:aaai~~JoVALE: Detecting Human Actions in Video Using Audiovisual and Language Contexts~Taein Son, Soo Won Seo 외 3명~~conf/aaai/Son0KLC25
 ADR~2025~c:cvpr~~Resilient Sensor Fusion Under Adverse Sensor Failures via Multi-Modal Expert Fusion~Konyul Park, Yecheol Kim 외 2명~~conf/cvpr/ParkKKC25
 ADR~2025~c:iccv~~RCTDistill: Cross-Modal Knowledge Distillation Framework for Radar-Camera 3D Object Detection with Temporal Fusion~Geonho Bang, Minjae Seong 외 6명~~conf/iccv/BangSKBOKKC25
+DBX=2026|j:pacmmod||1,2026|j:tos||1,2026|c:sac||1,2025|j:pacmmod||2,2025|j:tc||1,2024|j:taco||1,2024|c:cluster|W|1,2026|c:cgo||1,2026|c:dasfaa||6
+DBX~2026~j:pacmmod~~Translytical Processing via DB-OS Co-designed Buffer: Cross-Engine Isolation and Tunable Update Visibility for HTAP~Dongkwang Kim, Keonwook Park 외 2명~~journals/pacmmod/KimPCJ26
+DBX~2026~j:tos~~P2Cache: Enhancing Data-Centric Applications via Application-Guided Management of OS Page Caches~Dusol Lee, Inhyuk Choi 외 3명~~journals/tos/LeeCLJK26
+DBX~2026~c:sac~~Adaptive Page Migration for Tiered Memory Systems via Working Set Awareness~Hyolim Hong, Hyungsoo Jung~~conf/sac/HongJ26
+DBX~2026~c:cgo~~FORTE: Online DataFrame Query Optimizer~Yoonho Choi, Kyoungtae Lee 외 3명~~conf/cgo/ChoiLKJS26
+DBX~2025~j:pacmmod~~Rapid Data Ingestion through DB-OS Co-design~Kyungmin Lim, Minseok Yoon 외 3명~~journals/pacmmod/LimYKFJ25
+DBX~2025~j:pacmmod~~Counting Is All You Need for Instant Tuple Discovery: Enabling Real-Time HTAP in Standalone DBMSs~Kyungmin Lim, Minseok Yoon 외 3명~~journals/pacmmod/LimYKFJ25a
+DBX~2025~j:tc~~MDC+: A Cooperative Approach to Memory-Efficient Fork-Based Checkpointing for In-Memory Database Systems~Cheolgi Min, Jiwoong Park 외 2명~~journals/tc/MinPYJ25
+DBX~2024~j:taco~~ISP Agent: A Generalized In-storage-processing Workload Offloading Framework by Providing Multiple Optimizatio~Seokwon Kang, Jongbin Kim 외 6명~~journals/taco/KangKLLSJSP24

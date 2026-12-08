@@ -10,6 +10,9 @@ SHORT = {'CVLab-KM': 'CV Lab (이경무)', 'CVLab-BH': 'CV Lab (한보형)', 'MR
          'SCALE': 'SCALE Lab', 'DataMining': 'Data Mining Lab', 'QuantumLab': 'Quantum Lab', 'MetaPerception': 'Meta Perception Lab',
          'RobotLearning': 'Scalable Robot Learning Lab', 'BI': 'Biointelligence Lab', 'CompSec': 'Computer Security Lab', 'AFDS': 'AFDS Lab'}
 NAMEFIX = {}
+# dblp 편집(proceedings) 기록 — 논문이 아니라서 집계에서 뺌
+PROC = {'SCALE': [('2026', 'c:iwmm', 1)], 'ARC': [('2024', 'c:iwmm', 1)], 'DBX': [('2026', 'c:dasfaa', 6)],
+        'KDD': [('2026', 'c:dasfaa', 6), ('2026', 'c:kdd', 1)]}
 FOCUSFIX = {}
 NO_PUBS = {'PQE': 'dblp 미등재 분야(광자·양자 공학)라 연구실 홈페이지 논문 목록 기준으로 셌어요'}
 INTERN_HITS = {}
@@ -42,12 +45,17 @@ for fn in ('dblp_raw.txt',):
         if not line: continue
         if '~' in line:
             lid, y, pre, flag, title, authors, iv, key = line.split('~')
-            if re.match(r"Editor|Korea Day", title): continue
+            if re.match(r"Editor|Korea Day", title) or re.match(r'conf/[^/]+/\d{4}(-\d+)?$', key): continue
             v = venue_of(pre, flag); tier, label = v if v else ('기타', pre)
             recent[lid].append({'y': int(y), 'tier': tier, 'venue': label, 'title': title, 'authors': authors, 'interns': [], 'key': key})
         else:
             lid, rest = line.split('=', 1)
             agg[lid] = [x.split('|') for x in rest.split(',') if x]
+            for y_, pre_, n_ in PROC.get(lid, []):
+                for e in agg[lid]:
+                    if e[0] == y_ and e[1] == pre_ and e[2] == '':
+                        e[3] = str(int(e[3]) - n_)
+                agg[lid] = [e for e in agg[lid] if int(e[3]) > 0]
 
 MID2BIG = {mid: big for big, _, mids in TREE for mid, _, _ in mids}
 def slug(s): return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')

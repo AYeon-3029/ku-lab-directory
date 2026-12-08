@@ -4,7 +4,7 @@ MIPAL	곽노준	Nojun Kwak	CSE	MIPAL	https://mipal.snu.ac.kr/	기계학습, 패�
 CCLab	권가진	Gahgene Gweon	CSE	CCLab	https://cclab.snu.ac.kr/	HCI, 협업·학습 지원 시스템
 MMLab	권태경	Taekyoung Kwon	CSE	인터넷 융합 및 보안 연구실	http://mmlab.snu.ac.kr/~tk/	무선 네트워크, 네트워크 보안
 VisionLab	김건희	Gunhee Kim	CSE	시각 및 학습 연구실	http://vision.snu.ac.kr/	컴퓨터 비전, 기계학습, 자연어 처리
-BHI	김선	Sun Kim	CSE	생물정보 및 생명정보 연구실	http://biohealth.snu.ac.kr	생물정보학, 바이오 AI
+BHI	김선	Sun Kim	CSE	생물정보 및 생명정보 연구실	https://bhi-kimlab.github.io/	생물정보학, 바이오 AI
 CARES	김지홍	Jihong Kim	CSE	임베디드 시스템 연구실	http://cares.snu.ac.kr	플래시 메모리 시스템, 임베디드 시스템 최적화
 CSL	김진수	Jin-Soo Kim	CSE	시스템 소프트웨어 및 구조 연구실	http://csl.snu.ac.kr/	운영체제, 스토리지 시스템, 병렬·분산 컴퓨팅
 PQE	김창순	Changsoon Kim	CSE	광자·양자 공학 연구실	https://pqe.snu.ac.kr/	광자·양자 공학, 광전자 소자
@@ -57,7 +57,7 @@ VIPLab	이준석	Joonseok Lee	GSDS	VIP Lab	http://viplab.snu.ac.kr/	기계학습
 JGJang	장준기	Jun-Gi Jang	GSDS	장준기 교수 연구실	https://jungijang.github.io/	데이터 마이닝, 확장 가능한 데이터 시스템
 DBX	정형수	Hyungsoo Jung	GSDS	DBX Lab	https://dbx.snu.ac.kr/	데이터 레이크하우스 시스템
 YohanJo	조요한	Yohan Jo	GSDS	조요한 교수 연구실	https://yohanjo.github.io/	자연어 처리, 대화 시스템
-MRLGraphics	고형석	Hyeong-Seok Ko	ECE	그래픽스 및 미디어 연구실	http://graphics.snu.ac.kr/~ko	컴퓨터 애니메이션, 디지털 액터
+MRLGraphics	고형석	Hyeong-Seok Ko	ECE	그래픽스 및 미디어 연구실	https://ece.snu.ac.kr/research-faculty/faculty/full-time	컴퓨터 애니메이션, 디지털 액터
 HILab	김남수	Nam Soo Kim	ECE	Human Interface Lab	http://hi.snu.ac.kr/	인공지능, 음성·음향 신호처리
 3DVision	김영민	Young Min Kim	ECE	3D Vision Lab	https://3d.snu.ac.kr/	3차원 비전
 HPCS	김장우	Jangwoo Kim	ECE	고성능 컴퓨터 시스템 연구실	https://hpcs.snu.ac.kr/~jangwoo	컴퓨터 구조, 시스템 설계
@@ -90,5 +90,5 @@ ISPL	조남익	Nam Ik Cho	ECE	영상신호처리 연구실	http://ispl.snu.ac.kr
 WCISL	최완	Wan Choi	ECE	WCISL	http://wcisl.snu.ac.kr	무선통신, 기계학습, 신호처리, 정보이론
 PPolon	최종현	Jonghyun Choi	ECE	최종현 교수 연구실	https://ppolon.github.io	컴퓨터 비전, 멀티모달 AI, 자연어 처리
 ADR	최준원	Jun Won Choi	ECE	ADR Lab	http://adr.snu.ac.kr	인공지능, 로봇 인지, 자율주행
-CVLab-BH	한보형	Bohyung Han	ECE	컴퓨터 비전 연구실	http://cvlab.snu.ac.kr/~bhhan	컴퓨터 비전, 머신러닝
+CVLab-BH	한보형	Bohyung Han	ECE	컴퓨터 비전 연구실	https://cv.snu.ac.kr/index.php/~bhhan/	컴퓨터 비전, 머신러닝
 Redwood	홍성수	Seongsoo Hong	ECE	실시간 운영체제 연구실	http://redwood.snu.ac.kr/	실시간 시스템, 미들웨어
