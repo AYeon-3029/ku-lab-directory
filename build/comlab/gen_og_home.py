@@ -18,8 +18,8 @@ h1{{margin:58px 0 0;font-size:68px;line-height:1.16;font-weight:900;letter-spaci
 .c b{{font-size:27px;font-weight:900;letter-spacing:-.03em;position:relative}}
 .c span{{position:absolute;right:22px;bottom:16px;font-size:20px;font-weight:500}}.c span em{{font-style:normal;font-size:40px;font-weight:900;margin-right:3px}}
 .c img{{position:absolute;opacity:.16}}
-.ku{{background:#A6192E}}.ka{{background:#0B4EA2}}.sn{{background:#012D84}}.ys{{background:#003876}}.sk{{background:#125347}}.hy{{background:#0E4A84}}
-.ku img{{height:250px;left:90px;top:-50px}}.ka img{{width:110px;left:22px;bottom:26px}}.sn img,.ys img,.sk img,.hy img{{height:170px;left:100px;top:6px}}.sk img{{opacity:.16;height:220px;left:62px;top:-22px}}
+.ku{{background:#A6192E}}.ka{{background:#0B4EA2}}.sn{{background:#012D84}}.ys{{background:#003876}}.sk{{background:linear-gradient(100deg,#659A32,#73A83D)}}.hy{{background:#0E4A84}}
+.ku img{{height:250px;left:90px;top:-50px}}.ka img{{width:110px;left:22px;bottom:26px}}.sn img,.ys img,.sk img,.hy img{{height:170px;left:100px;top:6px}}.sk img{{opacity:.18}}
 </style></head><body>
 <div class="l"><div class="brand">{LOGO}<b>컴랩</b></div>
 <h1>어떤 연구실을<br>찾고 있나요?</h1>
@@ -30,7 +30,7 @@ h1{{margin:58px 0 0;font-size:68px;line-height:1.16;font-weight:900;letter-spaci
 <div class="c ka"><img src="data:image/png;base64,{b64('kaist_mark.png')}"><b>KAIST</b><span><em>{ka_n}</em>곳</span></div>
 <div class="c sn"><img src="data:image/png;base64,{b64('snu_mark.png')}"><b>서울대</b><span><em>{sn_n}</em>곳</span></div>
 <div class="c ys"><img src="data:image/png;base64,{b64('yonsei_mark.png')}"><b>연세대</b><span><em>{N['yonsei']}</em>곳</span></div>
-<div class="c sk"><img src="data:image/png;base64,{b64('skku_mark_mint.png')}"><b>성균관대</b><span><em>{N['skku']}</em>곳</span></div>
+<div class="c sk"><img src="data:image/png;base64,{b64('skku_mark_ivory.png')}"><b>성균관대</b><span><em>{N['skku']}</em>곳</span></div>
 <div class="c hy"><img src="data:image/png;base64,{b64('hanyang_mark.png')}"><b>한양대</b><span><em>{N['hanyang']}</em>곳</span></div>
 </div></body></html>'''
 with sync_playwright() as p:
