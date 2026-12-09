@@ -20,7 +20,12 @@ SCHOOLS = [
          dep='전산학부, 김재철AI대학원, AI대학 4개 학과'),
     dict(id='snu', name='서울대학교', short='서울대', c='#012D84', soft='#EEF2FA', data='../snu/data.json', mark='snu_mark.png', mk='snu',
          dep='컴퓨터공학부, 데이터사이언스대학원, 전기·정보공학부'),
-    dict(id='yonsei', name='연세대학교', short='연세대', data=None),
+    dict(id='yonsei', name='연세대학교', short='연세대', c='#003876', soft='#EDF2F8', data='../yonsei/data.json', mark='yonsei_mark.png', mk='yonsei',
+         dep='첨단컴퓨팅학부, 전기전자공학부'),
+    dict(id='skku', name='성균관대학교', short='성균관대', c='#2E6B1E', soft='#EFF6EA', data='../skku/data.json', mark='skku_mark.png', mk='skku',
+         dep='소프트웨어융합대학, 전자전기공학부'),
+    dict(id='hanyang', name='한양대학교', short='한양대', c='#0E4A84', soft='#EDF3F9', data='../hanyang/data.json', mark='hanyang_mark.png', mk='hanyang',
+         dep='컴퓨터소프트웨어학부, 데이터사이언스학부, 융합전자공학부'),
 ]
 # 소식: dict(date='2026-11-20', school='ku', lab='IDEA', slug='idea', title='...', url='...')
 NEWS = []
@@ -43,6 +48,7 @@ LOGO = '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="3" width="36"
 CHIPS = ['LLM', '컴퓨터 비전', '강화학습', '로보틱스', '보안', '추천 시스템', '반도체', '그래픽스']
 
 ACTIVE = [sc for sc in SCHOOLS if sc['data']]
+ALLSHORT = '·'.join(sc['short'] for sc in ACTIVE); TOTAL = sum(sc['n'] for sc in ACTIVE)
 SC = json.dumps({sc['id']: [sc['c'], sc['soft']] for sc in ACTIVE})
 SN = json.dumps({sc['id']: sc['short'] for sc in ACTIVE}, ensure_ascii=False)
 TOTAL = sum(sc['n'] for sc in ACTIVE)
@@ -66,11 +72,11 @@ NEWS_HTML = ('<ul class="news">' + ''.join(news_item(n) for n in sorted(NEWS, ke
 html = f'''<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>컴랩 — 대학 컴퓨터·AI 연구실 찾기</title>
-<meta name="description" content="고려대 {kus[0]}곳, KAIST {kas[0]}곳, 서울대 {SCHOOLS[2]["n"]}곳. 컴퓨터·AI 연구실을 분야, 교수, 키워드로 한 번에 찾아보세요.">
+<meta name="description" content="{ALLSHORT} 컴퓨터·AI 연구실 {TOTAL}곳을 분야, 교수, 키워드로 한 번에 찾아보세요.">
 <meta property="og:type" content="website"><meta property="og:site_name" content="컴랩"><meta property="og:url" content="https://ku-lab-directory.vercel.app/">
 <meta property="og:title" content="컴랩 — 대학 컴퓨터·AI 연구실 찾기">
-<meta property="og:description" content="고려대 {kus[0]}곳, KAIST {kas[0]}곳, 서울대 {SCHOOLS[2]["n"]}곳. 연구 분야, 2024–26 논문 실적, 학부 인턴, 졸업생 진로로 연구실을 비교해 보세요.">
-<meta property="og:image" content="https://ku-lab-directory.vercel.app/og.png?v=3"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:description" content="{ALLSHORT} 컴퓨터·AI 연구실 {TOTAL}곳. 연구 분야, 2024–26 논문 실적, 학부 인턴, 졸업생 진로로 연구실을 비교해 보세요.">
+<meta property="og:image" content="https://ku-lab-directory.vercel.app/og.png?v=4"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffffff">
 <link rel="icon" href="{FAV}">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
@@ -116,7 +122,7 @@ mark{{background:#FFF1B8;color:inherit;border-radius:2px}}
 
 .block{{margin:72px 0 0}}
 h2{{font-size:20px;font-weight:800;letter-spacing:-.02em;margin:0 0 14px}}
-.schools{{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}}
+.schools{{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}}
 .sch{{border-radius:18px;padding:22px 22px 18px;display:flex;flex-direction:column;min-height:176px;position:relative;overflow:hidden}}
 .sch.on{{background:var(--c);color:#fff;transition:transform .2s ease}}
 .sch .big{{font-size:24px;font-weight:850;letter-spacing:-.03em}}
@@ -124,7 +130,7 @@ h2{{font-size:20px;font-weight:800;letter-spacing:-.02em;margin:0 0 14px}}
 .sch .row{{margin-top:auto;padding-top:18px;display:flex;justify-content:space-between;align-items:flex-end;gap:8px}}
 .sch .n{{font-size:14px;opacity:.9}}.sch .n b{{font-size:26px;font-weight:800;margin-right:2px}}
 .sch .go{{font-size:13.5px;font-weight:700;background:rgba(255,255,255,.16);border-radius:9px;padding:8px 12px;white-space:nowrap}}
-.sch .mark{{position:absolute;opacity:.13;pointer-events:none;user-select:none;right:20px;bottom:18px}}.mark[data-k=ku]{{height:240px;right:-10px;top:-44px;bottom:auto;opacity:.15}}.mark[data-k=kaist]{{width:min(168px,calc(100% - 100px));right:16px;bottom:20px}}.mark[data-k=snu]{{height:176px;right:-18px;top:-8px;bottom:auto;opacity:.14}}.sch>span{{position:relative}}
+.sch .mark{{position:absolute;opacity:.13;pointer-events:none;user-select:none;right:20px;bottom:18px}}.mark[data-k=ku]{{height:240px;right:-10px;top:-44px;bottom:auto;opacity:.15}}.mark[data-k=kaist]{{width:min(168px,calc(100% - 100px));right:16px;bottom:20px}}.mark[data-k=snu]{{height:176px;right:-18px;top:-8px;bottom:auto;opacity:.14}}.mark[data-k=yonsei],.mark[data-k=skku],.mark[data-k=hanyang]{{height:176px;right:-18px;top:-8px;bottom:auto;opacity:.13}}.sch>span{{position:relative}}
 .sch.wait{{border:1.5px dashed #D5D8DE;color:var(--ink3)}}
 .sch.wait .st{{margin-top:auto;font-size:13.5px;font-weight:600}}
 @media (hover:hover) and (pointer:fine){{.sch.on:hover{{transform:translateY(-3px)}}.sch.on:hover .go{{background:rgba(255,255,255,.26)}}}}
@@ -164,7 +170,7 @@ footer a{{text-decoration:underline}}
 @media (max-width:680px){{
   .wrap{{padding:0 16px}}.find{{padding-top:7vh}}.sub{{font-size:15px}}
   #q{{height:54px;font-size:16px}}
-  .block{{margin-top:52px}}.schools{{grid-template-columns:1fr 1fr;gap:10px}}.sch{{min-height:150px;padding:18px 16px 16px}}.sch .big{{font-size:19px}}.sch .dep{{display:none}}.mark[data-k=ku]{{height:196px;right:-12px;top:-38px;bottom:auto}}.mark[data-k=kaist]{{width:min(112px,calc(100% - 80px));right:12px;bottom:18px}}.mark[data-k=snu]{{height:128px;right:-14px;top:-4px;bottom:auto}}.sch .go{{display:none}}.news a{{grid-template-columns:auto 1fr;}}.news time{{grid-column:1/-1}}
+  .block{{margin-top:52px}}.schools{{grid-template-columns:1fr 1fr;gap:10px}}.sch{{min-height:150px;padding:18px 16px 16px}}.sch .big{{font-size:19px}}.sch .dep{{display:none}}.mark[data-k=ku]{{height:196px;right:-12px;top:-38px;bottom:auto}}.mark[data-k=kaist]{{width:min(112px,calc(100% - 80px));right:12px;bottom:18px}}.mark[data-k=snu]{{height:128px;right:-14px;top:-4px;bottom:auto}}.mark[data-k=yonsei],.mark[data-k=skku],.mark[data-k=hanyang]{{height:128px;right:-14px;top:-4px;bottom:auto}}.sch .go{{display:none}}.news a{{grid-template-columns:auto 1fr;}}.news time{{grid-column:1/-1}}
   .res a{{padding:13px 14px}}
   .two{{grid-template-columns:1fr;gap:44px}}#ask{{grid-template-columns:1fr}}
 }}

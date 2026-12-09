@@ -1,0 +1,49 @@
+#id	ko	en	dept	labname	url	area
+NLPLab	고영중	Youngjoong Ko	SW	자연어처리연구실	https://nlplab.skku.edu	자연어처리, 정보검색, RAG
+SecAI	구형준	Hyungjoon Koo	SW	인공지능을활용한보안연구실	https://secai.skku.edu	소프트웨어·시스템 보안, AI 보안
+Kweon	권원빈	Wonbin Kweon	SW	권원빈 교수 연구실	https://sw.skku.edu/sw/faculty.do	추천 시스템, 정보검색, 신뢰 가능한 AI
+AppliedAI	김광수	Kwangsu Kim	SW	인공지능융합연구실	https://appliedai.skku.edu/	인공지능, AI 응용
+CSI	김유성	Yusung Kim	SW	Computer Systems and Intelligence Lab	https://csi-skku.github.io	지능형 시스템, 강화학습
+SecLab	김형식	Hyoungshick Kim	SW	보안공학 연구실	https://seclab.skku.edu/	정보보호, 사용자 보안
+DICL	남범석	Beomseok Nam	SW	대용량 데이터처리 연구실	https://dicl.skku.edu	대용량 데이터 처리 시스템, 스토리지
+ArchLab	민동문	Dongmoon Min	SW	컴퓨터 구조 연구실	https://archlab.skku.edu	컴퓨터 구조, 시스템 설계
+HLILab	박진영	JinYeong Bak	SW	HLILab	https://hli.skku.edu	자연어처리, 대화 시스템
+LearnData	박호건	Hogun Park	SW	LearnData Lab	https://learndatalab.github.io/	그래프 기계학습, 설명가능 AI
+Seo	서의성	Euiseong Seo	SW	서의성 교수 연구실	https://sw.skku.edu/sw/faculty.do	운영체제, 시스템 소프트웨어
+NYX	신동군	Dongkun Shin	SW	지능형 임베디드 시스템 연구실	https://nyx.skku.ac.kr	임베디드 시스템, 스토리지, 온디바이스 AI
+SLPR	심규홍	Kyuhong Shim	SW	음성 및 자연어처리 연구실	https://sites.google.com/view/slpr	음성 인식, 자연어 처리
+InfoLab	타메르 아부하메드	Tamer Abuhmed	SW	InfoLab	https://infolab.skku.edu/	소프트웨어공학, 보안, 의료 AI
+Yeom	염익준	Ikjun Yeom	SW	염익준 교수 연구실	https://sw.skku.edu/sw/faculty.do	네트워크, 시스템
+CSIAgent	우홍욱	Honguk Woo	SW	CSI Agent Group	https://csiagentgroup.com/	임바디드 AI, 강화학습, AI 에이전트
+FCLab	이선재	Sunjae Lee	SW	Future Computing Lab	https://sites.google.com/view/fclab-skku	AI 에이전트, 인간-AI 상호작용, 모바일 시스템
+CGLab	이성길	Sungkil Lee	SW	컴퓨터그래픽스연구실	https://cg.skku.edu/	컴퓨터 그래픽스, 렌더링
+LeeES	이은석	Eunseok Lee	SW	이은석 교수 연구실	https://sw.skku.edu/sw/faculty.do	소프트웨어공학
+DIAL	이종욱	Jongwuk Lee	SW	데이터지능 및 학습 연구실	https://dial.skku.edu/home	데이터 지능, 정보검색, 자연어처리
+LeeJH	이지형	Jee-Hyong Lee	SW	이지형 교수 연구실	https://sw.skku.edu/sw/faculty.do	기계학습, 자연어처리
+ELL	이한국	Hankook Lee	SW	효율적 기계학습 연구실	https://ell.skku.edu	기계학습, 효율적 학습
+SSL	이호준	Hojoon Lee	SW	시스템보안 연구실	https://sslab.skku.edu	운영체제 보안, 소프트웨어 보안
+INGLab	정윤경	Yun-Gyung Cheong	SW	ING Lab	https://inglab.github.io/	인공지능, 대화형 AI, 게임 AI
+IoTLab	정재훈	Jaehoon Paul Jeong	SW	사물인터넷연구실	https://iotlab.skku.edu/	사물인터넷, 네트워크
+IDCLab	조재민	Jaemin Jo	SW	인터랙티브데이터컴퓨팅 연구실	https://idclab.skku.edu/	HCI, 정보 시각화
+CPL	조형민	Hyungmin Cho	SW	컴퓨팅 플랫폼 연구실	https://cpl.skku.edu/cplpage/	컴퓨터 아키텍처, 신뢰성
+SAL	차수영	Sooyoung Cha	SW	소프트웨어 분석 연구실	https://sal.skku.edu/	소프트웨어 공학, 프로그램 분석
+HIT	최형기	Hyoung-Kee Choi	SW	인터넷보안연구실	https://hit.skku.edu/	네트워크 보안, 정보보호
+ARCS	한환수	Hwansoo Han	SW	컴파일러 시스템 연구실	https://arcs.skku.edu	병렬 컴퓨팅, 컴파일러
+HeoJP	허재필	Jae-Pil Heo	SW	허재필 교수 연구실	https://sw.skku.edu/sw/faculty.do	컴퓨터 비전
+SoftSec	황성재	Sungjae Hwang	SW	소프트웨어 보안 연구실	https://softsec.skku.edu	정보보호, 프로그래밍 언어
+WooSS	우사이먼	Simon S. Woo	SW	우사이먼 교수 연구실	https://sw.skku.edu/sw/faculty.do	이상탐지, 데이터 마이닝, 보안·프라이버시
+MONET	추현승	Hyunseung Choo	SW	수퍼인텔리전스연구실	http://monet.skku.edu	의료영상 처리, 6G·AI 네트워크, IoT
+IRIS	고종환	Jong Hwan Ko	EE	IRIS Lab	https://iris.skku.edu	온디바이스 AI, 인메모리·뉴로모픽 컴퓨팅
+KucLab	국태용	Tae-Yong Kuc	EE	지능로봇 연구실	https://ice.skku.edu/ice/faculty_eee.do	지능 로봇
+BrainMIL	권민혜	Minhae Kwon	EE	Brain and Machine Intelligence Lab	https://brainmil.wordpress.com/	강화학습, 피지컬 AI, 로보틱스
+MIPL	박현진	Hyunjin Park	EE	의료영상처리연구실	https://mipskku.wixsite.com/mipl	의료영상 처리, 영상 분할·정합
+ICAN	서효운	Hyowoon Seo	EE	지능형 통신 및 네트워크 연구실	https://sites.google.com/view/icanlab/home	지능형 통신, 분산·연합 학습
+MSL	신지태	Jitae Shin	EE	미디어시스템연구실	https://msl.skku.edu	영상신호처리, 딥러닝
+CANVAS	유현승	Hyeonseung Yu	EE	전산 시각 시스템 연구실	https://www.canvas-lab.com	3D 디스플레이, 뉴럴 그래픽스
+WINLab	이기송	Kisong Lee	EE	무선지능연구실	https://winlab-skku.github.io/	무선통신 최적화, 에이전틱 AI 통신
+VisionLab	이준호	Junho Lee	EE	컴퓨터비전 연구실	https://vision.skku.ac.kr	컴퓨터 비전, 생성 AI
+NESL	이태진	Tae-Jin Lee	EE	네트워크시스템연구실	https://nesl.skku.ac.kr	통신 네트워크, 성능 분석
+ISP	임완수	Wansu Lim	EE	지능형신호처리연구실	https://isp.skku.edu	신호처리, 인공지능
+Media	전병우	Byeungwoo Jeon	EE	디지털미디어연구실	https://media.skku.ac.kr	비디오 코딩, 영상처리
+MIDAS	전일용	Il Yong Chun	EE	인공지능 및 데이터과학 연구실	https://www.midasl.ch	인공지능, 컴퓨터 비전, 계산영상
+NTL	정민영	Min Young Chung	EE	네트워크기술연구소	https://ntl.skku.edu	통신 및 신호처리, 네트워크

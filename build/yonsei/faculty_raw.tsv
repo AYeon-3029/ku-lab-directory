@@ -1,0 +1,59 @@
+#id	ko	en	dept	labname	url	area
+NSLab	김규영	Gyuyeong Kim	CS	네트워킹 및 시스템 연구실	https://nslab.yonsei.ac.kr/	네트워크 및 분산 시스템, 시스템 소프트웨어
+HDI-DK	김대현	Dae Hyun Kim	CS	휴먼-데이터 인터랙션 연구실	https://dhkim16.github.io/	HCI, 휴먼-AI 인터랙션, 데이터 시각화
+CIPLab	김선주	Seon Joo Kim	CS	계산영상 연구실	https://www.ciplab.kr/	컴퓨터 비전, 그래픽스, 계산영상학
+HPCP	김영석	Youngsok Kim	CS	고성능 컴퓨팅 플랫폼 연구실	https://hpcp.yonsei.ac.kr/	컴퓨터 아키텍처, GPU 병렬화, FPGA 가속
+LML	김재형	Jaehyung Kim	CS	언어 기계 학습 연구실	https://sites.google.com/view/jaehyungkim	기계 학습, 자연어처리, 언어모델
+FCAI	김지응	Jieung Kim	CS	정형 컴퓨팅 및 인공지능 연구실	https://sites.google.com/view/fcai-lab	프로그래밍 언어, 정형 검증, 신경망 신뢰성
+RIIL	김태리	Taery Kim	CS	로봇 지능 및 상호작용 연구실	https://taery-kim.notion.site/	로봇 지능, 인간-로봇 상호작용
+InfoSys	노알버트	Albert No	CS	인포메이션시스템즈 연구실	https://albert-no.github.io/	학습이론, 정보이론, 프라이버시, 확산 생성모델
+BDAI	박광현	Kwanghyun Park	CS	빅데이터시스템&AI 연구실	https://bdai.yonsei.ac.kr/	데이터 중심 AI, ML용 DBMS, 빅데이터·클라우드 시스템
+DELab	박상현	Sanghyun Park	CS	데이터공학 연구실	http://delab.yonsei.ac.kr/	데이터베이스 튜닝, 시계열 예측, AI 신약 개발
+MAIS	박성훈	Seonghoon Park	CS	모바일 인공지능 및 시스템 연구실	https://mais.yonsei.ac.kr/	모바일 시스템, 온디바이스 AI, 운영체제
+ASO	박영준	Yongjun Park	CS	어플리케이션 대상 시스템 최적화 연구실	https://sites.google.com/view/asolabysu/home	딥러닝 컴파일러, GPU/NPU/PIM 시스템 SW
+VLab	박은병	Eunbyung Park	CS	V-Lab	https://v-laboratory.github.io	컴퓨터 비전, 비주얼 컴퓨팅, 기계학습
+TMI	백종덕	Jongduk Baek	CS	Translational Medical Imaging Lab	https://yonsei-tmi.github.io	의료 인공지능, 의료영상
+ELC	벅스텔러 번트	Bernd Burgstaller	CS	ELC Lab	https://elc.yonsei.ac.kr/	컴파일러, 병렬·임베디드 시스템
+SSLab	송도경	Dokyung Song	CS	시스템 보안 연구실	https://sslab.yonsei.ac.kr/	시스템 보안, 퍼징
+OPT	안형찬	Hyung-Chan An	CS	최적화및응용 연구실	https://opt.yonsei.ac.kr	알고리즘, 조합 최적화
+LangLab	여진영	Jinyoung Yeo	CS	언어 및 범용인공지능 연구실	https://langlab.yonsei.ac.kr/	자연어처리, LLM, 범용 인공지능
+DCLab	이경우	Kyoungwoo Lee	CS	디펜더블컴퓨팅 연구실	http://dclab.yonsei.ac.kr/	신뢰성 컴퓨팅, 임베디드 시스템
+ICL	이경호	Kyong-Ho Lee	CS	인터넷컴퓨팅 연구실	https://icl.yonsei.ac.kr/	지식 그래프, 웹, 데이터 지능
+DLI	이동하	Dongha Lee	CS	데이터인텔리전스 연구실	https://dli.yonsei.ac.kr	데이터 마이닝, 추천, 자연어처리
+HPHCI	이병주	Byungjoo Lee	CS	고성능 인간-컴퓨터 상호작용 연구실	https://hphci.yonsei.ac.kr	HCI, 인간 성능 모델링
+HDI-BL	이봉신	Bongshin Lee	CS	휴먼-데이터 인터랙션 연구실	https://bongshiny.com/	데이터 시각화, HCI
+WINet	이수경	Su-Kyoung Lee	CS	무선네트워킹 연구실	http://winet.yonsei.ac.kr/	무선 네트워크, 모바일 컴퓨팅
+ROPHI	이용현	Yonghyeon Lee	CS	로보틱스 및 피지컬 AI 연구실	https://rophi-lab.github.io/	로보틱스, 피지컬 AI
+CGA	이인권	In-Kwon Lee	CS	컴퓨터그래픽스 연구실	https://cga.yonsei.ac.kr/	컴퓨터 그래픽스, 애니메이션
+DIL	이종민	Jongmin Lee	CS	의사결정 지능 및 학습 연구실	https://dil.yonsei.ac.kr/	강화학습, 의사결정
+RTCL	이진규	Jinkyu Lee	CS	실시간 컴퓨팅 연구실	https://rtcl-yonsei.github.io/website/	실시간 시스템
+VAI	전해곤	Hae-Gon Jeon	CS	시각인공지능 연구실	https://sites.google.com/site/hgjeoncv	컴퓨터 비전, 3D 비전
+CSLab	정진규	Jinkyu Jeong	CS	스케일러블 시스템 소프트웨어 연구실	https://cslab.yonsei.ac.kr/	운영체제, 스토리지, 시스템 소프트웨어
+SCLab	조성배	Sung-Bae Cho	CS	소프트컴퓨팅 연구실	https://sclab.yonsei.ac.kr/	소프트 컴퓨팅, 인공지능
+MOBED	차호정	Hojung Cha	CS	모바일임베디드시스템 연구실	https://mobed.yonsei.ac.kr/	모바일·임베디드 시스템
+EdgeAI	한동준	Dong-Jun Han	CS	Edge AI 연구실	https://sites.google.com/view/djhan930	엣지 AI, 연합학습
+MNet	한승재	Seungjae Han	CS	모바일네트워킹 연구실	https://mnet.yonsei.ac.kr/	모바일 네트워킹
+TOC	한요섭	Yo-Sub Han	CS	계산이론 연구실	https://toc.yonsei.ac.kr/	계산이론, 오토마타
+MICV	황성재	Seong Jae Hwang	CS	의료영상분석및비전 연구실	https://micv.yonsei.ac.kr/	의료영상 분석, 컴퓨터 비전
+SRIP	강문기	Moon Gi Kang	EE	초해상도 영상처리 연구실	https://srip.yonsei.ac.kr/	영상처리, 초해상도
+SoC	강성호	Sungho Kang	EE	컴퓨터 시스템 및 고신뢰성 SoC 연구실	https://soc.yonsei.ac.kr/	컴퓨터 시스템, SoC 신뢰성
+DSP	강홍구	Hong-Goo Kang	EE	디지털 신호처리 연구실	https://dsp.yonsei.ac.kr/	음성 신호처리, 음성 AI
+KIMCHI	김동현B	Dong-Hyun Kim	EE	의료영상연구실	https://kimchi.yonsei.ac.kr/	MRI, 의료영상
+RAMO	김성륜	Seong-Lyun Kim	EE	로보틱 및 무선네트워크 연구실	http://www.ramoyonsei.com/	무선 네트워크, 로보틱스
+WIN	김영용	Young-Yong Kim	EE	무선 및 인터넷 연구실	http://web.yonsei.ac.kr/win/	무선 인터넷, 네트워크
+CILab	김은태	Euntai Kim	EE	CI 연구실	https://cilab.yonsei.ac.kr/	컴퓨터 비전, 로보틱스, 지능 시스템
+MMAI	김종유	Jongyoo Kim	EE	Multimedia AI Lab	https://mmai.yonsei.ac.kr/	멀티미디어 AI, 영상 생성
+CORELab	김한준	Hanjun Kim	EE	컴파일러 최적화 연구실	https://corelab.yonsei.ac.kr/	컴파일러, 병렬화
+ESCAL	노원우	Won Woo Ro	EE	임베디드시스템 및 컴퓨터 구조 연구실	https://escal.yonsei.ac.kr/	컴퓨터 구조, GPU, 임베디드 시스템
+SLL	송은우	Eunwoo Song	EE	Speech and Language Lab	https://sewplay.github.io/	음성 합성, 음성·언어 AI
+CASL	송진호	William Jinho Song	EE	지능형 컴퓨팅 시스템 연구실	https://casl.yonsei.ac.kr/	컴퓨터 구조, AI 시스템
+DATES	양준성	Joon-Sung Yang	EE	지능형 시스템 구조 및 설계 연구실	https://sites.google.com/yonsei.ac.kr/dates	AI 하드웨어, 메모리 시스템
+ISL	이규호	KyuHo Lee	EE	지능형 시스템 연구실	https://ee.yonsei.ac.kr/ee/research/lab.do	지능형 시스템
+MVP	이상윤	Sangyoun Lee	EE	영상인식연구실	https://mvp.yonsei.ac.kr/	컴퓨터 비전, 영상 인식
+Insight	이상훈	Sanghoon Lee	EE	다차원 융합연구실	https://insight.yonsei.ac.kr/	영상 품질, 3D·VR 비전
+NRL	이장원	Jang-Won Lee	EE	통신망 연구실	https://nrl.yonsei.ac.kr/	통신 네트워크, 자원 최적화
+ICS	이제민	Jemin Lee	EE	정보통신 및 보안 연구실	https://sites.google.com/site/jeminlee	통신 보안, 무선 네트워크
+DTL	정의영	Eui-Young Chung	EE	설계기술연구실	https://dtl.yonsei.ac.kr/	메모리·스토리지 시스템, SoC 설계
+CNL	정종문	Jong-Moon Chung	EE	통신·네트워크 연구실	https://cnl.yonsei.ac.kr/	통신 네트워크, AI 네트워킹
+CVLab	함범섭	Bumsub Ham	EE	스마트 러닝 및 비전 연구실	https://cvlab.yonsei.ac.kr/	컴퓨터 비전, 기계학습
+MAI	황도식	Dosik Hwang	EE	의료인공지능 연구실	https://www.mai-lab.net/	의료 인공지능, 의료영상

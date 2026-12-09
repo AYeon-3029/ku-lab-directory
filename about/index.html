@@ -4,8 +4,8 @@
 <meta name="description" content="컴랩을 만든 사람을 소개해요.">
 <meta property="og:type" content="website"><meta property="og:site_name" content="컴랩"><meta property="og:url" content="https://ku-lab-directory.vercel.app/about/">
 <meta property="og:title" content="만든 사람 — 컴랩">
-<meta property="og:description" content="고려대 132곳, KAIST 97곳, 서울대 93곳. 연구 분야, 2024–26 논문 실적, 학부 인턴, 졸업생 진로로 연구실을 비교해 보세요.">
-<meta property="og:image" content="https://ku-lab-directory.vercel.app/og.png?v=3"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:description" content="고려대·KAIST·서울대·연세대·성균관대·한양대 컴퓨터·AI 연구실 470곳. 연구 분야, 2024–26 논문 실적, 학부 인턴, 졸업생 진로로 연구실을 비교해 보세요.">
+<meta property="og:image" content="https://ku-lab-directory.vercel.app/og.png?v=4"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox=%220%200%2040%2040%22%20xmlns=%22http://www.w3.org/2000/svg%22%3E%3Crect%20x=%222%22%20y=%223%22%20width=%2236%22%20height=%2234%22%20rx=%229%22%20fill=%22%231D2029%22/%3E%3Cpath%20d=%22M10%2014L18%2021L10%2028%22%20stroke=%22%23fff%22%20stroke-width=%224%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%20fill=%22none%22/%3E%3Crect%20x=%2220%22%20y=%2225%22%20width=%2211%22%20height=%224.5%22%20rx=%221.5%22%20fill=%22%23fff%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
@@ -51,7 +51,7 @@ mark{background:#FFF1B8;color:inherit;border-radius:2px}
 
 .block{margin:72px 0 0}
 h2{font-size:20px;font-weight:800;letter-spacing:-.02em;margin:0 0 14px}
-.schools{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.schools{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .sch{border-radius:18px;padding:22px 22px 18px;display:flex;flex-direction:column;min-height:176px;position:relative;overflow:hidden}
 .sch.on{background:var(--c);color:#fff;transition:transform .2s ease}
 .sch .big{font-size:24px;font-weight:850;letter-spacing:-.03em}
@@ -59,7 +59,7 @@ h2{font-size:20px;font-weight:800;letter-spacing:-.02em;margin:0 0 14px}
 .sch .row{margin-top:auto;padding-top:18px;display:flex;justify-content:space-between;align-items:flex-end;gap:8px}
 .sch .n{font-size:14px;opacity:.9}.sch .n b{font-size:26px;font-weight:800;margin-right:2px}
 .sch .go{font-size:13.5px;font-weight:700;background:rgba(255,255,255,.16);border-radius:9px;padding:8px 12px;white-space:nowrap}
-.sch .mark{position:absolute;opacity:.13;pointer-events:none;user-select:none;right:20px;bottom:18px}.mark[data-k=ku]{height:240px;right:-10px;top:-44px;bottom:auto;opacity:.15}.mark[data-k=kaist]{width:min(168px,calc(100% - 100px));right:16px;bottom:20px}.mark[data-k=snu]{height:176px;right:-18px;top:-8px;bottom:auto;opacity:.14}.sch>span{position:relative}
+.sch .mark{position:absolute;opacity:.13;pointer-events:none;user-select:none;right:20px;bottom:18px}.mark[data-k=ku]{height:240px;right:-10px;top:-44px;bottom:auto;opacity:.15}.mark[data-k=kaist]{width:min(168px,calc(100% - 100px));right:16px;bottom:20px}.mark[data-k=snu]{height:176px;right:-18px;top:-8px;bottom:auto;opacity:.14}.mark[data-k=yonsei],.mark[data-k=skku],.mark[data-k=hanyang]{height:176px;right:-18px;top:-8px;bottom:auto;opacity:.13}.sch>span{position:relative}
 .sch.wait{border:1.5px dashed #D5D8DE;color:var(--ink3)}
 .sch.wait .st{margin-top:auto;font-size:13.5px;font-weight:600}
 @media (hover:hover) and (pointer:fine){.sch.on:hover{transform:translateY(-3px)}.sch.on:hover .go{background:rgba(255,255,255,.26)}}
@@ -99,7 +99,7 @@ footer a{text-decoration:underline}
 @media (max-width:680px){
   .wrap{padding:0 16px}.find{padding-top:7vh}.sub{font-size:15px}
   #q{height:54px;font-size:16px}
-  .block{margin-top:52px}.schools{grid-template-columns:1fr 1fr;gap:10px}.sch{min-height:150px;padding:18px 16px 16px}.sch .big{font-size:19px}.sch .dep{display:none}.mark[data-k=ku]{height:196px;right:-12px;top:-38px;bottom:auto}.mark[data-k=kaist]{width:min(112px,calc(100% - 80px));right:12px;bottom:18px}.mark[data-k=snu]{height:128px;right:-14px;top:-4px;bottom:auto}.sch .go{display:none}.news a{grid-template-columns:auto 1fr;}.news time{grid-column:1/-1}
+  .block{margin-top:52px}.schools{grid-template-columns:1fr 1fr;gap:10px}.sch{min-height:150px;padding:18px 16px 16px}.sch .big{font-size:19px}.sch .dep{display:none}.mark[data-k=ku]{height:196px;right:-12px;top:-38px;bottom:auto}.mark[data-k=kaist]{width:min(112px,calc(100% - 80px));right:12px;bottom:18px}.mark[data-k=snu]{height:128px;right:-14px;top:-4px;bottom:auto}.mark[data-k=yonsei],.mark[data-k=skku],.mark[data-k=hanyang]{height:128px;right:-14px;top:-4px;bottom:auto}.sch .go{display:none}.news a{grid-template-columns:auto 1fr;}.news time{grid-column:1/-1}
   .res a{padding:13px 14px}
   .two{grid-template-columns:1fr;gap:44px}#ask{grid-template-columns:1fr}
 }
@@ -163,6 +163,9 @@ html.cl-open,html.cl-open body{overflow:hidden}
     <li><a href="/ku/" data-p="ku">고려대학교</a></li>
     <li><a href="/kaist/" data-p="kaist">KAIST</a></li>
     <li><a href="/snu/" data-p="snu">서울대학교</a></li>
+    <li><a href="/yonsei/" data-p="yonsei">연세대학교</a></li>
+    <li><a href="/skku/" data-p="skku">성균관대학교</a></li>
+    <li><a href="/hanyang/" data-p="hanyang">한양대학교</a></li>
   </ul>
   <p class="cl-g">컴랩</p>
   <ul>

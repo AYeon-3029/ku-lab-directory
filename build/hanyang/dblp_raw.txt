@@ -1,0 +1,302 @@
+SPLab=2026|j:iot||1,2026|j:tsc||1,2026|c:icde||1,2026|c:icfec||2,2025|j:access||1,2025|j:iot||1,2024|j:jsa||1
+SPLab~2026~c:icde~~Efficient Data Processing using On-the-Fly Host-PIM Interactions in a Commodity PIM System~Hyojune Kim, Jeonghyeon Joo 외 4명~~conf/icde/KimJPPHK26
+SPLab~2026~j:tsc~~Kafka-Thor: A Kafka-based In-Edge Data Streaming Platform for Enhanced V2X Services~Hyungseok Seo, Hagyeong Lee 외 3명~~journals/tsc/SeoLHRK26
+SPLab~2026~j:iot~~Snip-Cache: A code snippet caching system for LLM-based command-driven IoT systems~Chiwon Song, Sooyong Kang~~journals/iot/SongK26
+SPLab~2026~c:icfec~~Lifetime-Aware Zone Allocation for ZNS SSDS~Jinyoung Kim, Doeun Kim 외 3명~~conf/icfec/KimKSHK26
+SPLab~2026~c:icfec~~Practical Monitoring Tool for ZNS SSD Emulator~Junmo Seong, Doeun Kim 외 2명~~conf/icfec/SeongKHK26
+SPLab~2025~j:access~~Highly Parallel Regular Expression Matching Using a Real Processing-in-Memory System~Jeonghyeon Joo, Hyojune Kim 외 3명~~journals/access/JooKHIK25
+SPLab~2025~j:iot~~In-vehicle edge system for real-time dashcam video analysis~Seyul Lee, Jayden King 외 3명~~journals/iot/LeeKLHK25
+SPLab~2024~j:jsa~~Dynamic zone redistribution for key-value stores on zoned namespaces SSDs~Doeun Kim, Jinyoung Kim 외 4명~~journals/jsa/KimKCHRK24
+CALab=2026|j:jvca||1,2026|c:cvpr||1,2025|j:access||1,2025|j:cg||2,2025|j:cgf||1,2025|j:ict-express||1,2025|j:wcl||1,2025|c:siggrapha||1,2024|j:cg||1,2024|j:sensors||1,2024|j:vr||1,2024|c:eurographics||1,2024|c:pg|W|1,2024|c:sca|W|1
+CALab~2026~c:cvpr~~SyncMos: Scalable Motion Synchronisation for Multi-Agent Scene Interaction~Lingxiao Li, Dongwon Kim 외 4명~~conf/cvpr/LiKRCKR26
+CALab~2026~j:jvca~~Analysis of Robustness in Biped Locomotion Controllers~Gangrae Park, Seung-wook Ko 외 2명~~journals/jvca/ParkKKK26
+CALab~2025~c:siggrapha~~SRBTrack: Terrain-Adaptive Tracking of a Single-Rigid-Body Character Using Momentum-Mapped Space-Time Optimization~Hanyang Cao, Heyuan Yao 외 2명~~conf/siggrapha/CaoYLK25
+CALab~2025~j:access~~PMM: A Parametric Musculoskeletal Model Aligned With Human Body Shape~Gangrae Park, Dongwon Kim, Taesoo Kwon~~journals/access/ParkKK25b
+CALab~2025~j:cgf~~Learning Climbing Controllers for Physics-Based Characters~Kyungwon Kang, Taehong Gu, Taesoo Kwon~~journals/cgf/KangGK25
+CALab~2025~j:wcl~~Spatial Performance Analysis and Design Principles of Random Access-Based Wireless Mutual Broadcast in Various Spectral Environments~Taesoo Kwon~~journals/wcl/Kwon25
+CALab~2024~c:eurographics~~Utilizing Motion Matching with Deep Reinforcement Learning for Target Location Tasks~Jeongmin Lee, Taesoo Kwon 외 2명~~conf/eurographics/0004KS024
+CALab~2024~j:sensors~~Secrecy Performance Enhancement Using Self-Interference Cancellation in Wireless Mutual Broadcast Networks for Proximity-Based Services~Taesoo Kwon, Hyeonwoo Lee~~journals/sensors/KwonL24
+KennyLab=2026|j:cscl||1,2026|j:entcom||1,2026|j:vr||1,2026|c:chi|W|1,2026|c:chi||1,2025|j:access||2,2025|j:jits||1,2025|j:tciaig||1,2025|j:tvcg||2,2025|c:ismar|W|1,2025|c:ismar||1,2024|j:imwut||1,2024|j:taffco||1,2024|j:vr||1,2024|c:hic|W|1,2024|c:ismar||1,2024|c:iswc||1
+KennyLab~2026~c:chi~~Affective and Cognitive Feedback from a Robot for Human-attributed Failure Handling~Jihwan Kim, Myeongul Jung 외 4명~~conf/chi/KimJKRKK26
+KennyLab~2025~j:tvcg~~Can People's Brains Synchronize during Remote AR Collaboration?~Jaehwan You, Myeongul Jung, Kwanguk (Kenny) Kim~~journals/tvcg/YouJK25
+KennyLab~2025~j:tvcg~~When LLMs Recognize Your Space: Research on Experiences with Spatially Aware LLM Agents~Seungwoo Oh, Nakyoung An 외 3명~~journals/tvcg/OhACJK25
+KennyLab~2025~c:ismar~~TouchWalker: Real-Time Avatar Locomotion from Touchscreen Finger Walking~Geuntae Park, Jiwon Yi 외 3명~~conf/ismar/ParkYRKL25
+KennyLab~2025~j:access~~Teacher-Student Inter-Brain and Behavioral Synchronies in Remote Education~Jaehwan You, Myeongul Jung 외 2명~~journals/access/YouJSK25
+KennyLab~2025~j:access~~Optimizing Data Collection for Bodily Emotion Recognition: A Comparative Study~Youngwug Cho, Myeongul Jung 외 2명~~journals/access/ChoJBK25
+KennyLab~2024~j:imwut~~Transportation Mode Detection Technology to Predict Wheelchair Users' Life Satisfaction in Seoul, South Korea~Sungjin Hwang, Jiwoong Heo 외 6명~~journals/imwut/HwangHCMLKCK24
+KennyLab~2024~c:ismar~~Inter Brain Synchrony in Remote AR Education: Can Warming up Activities Positively Impact Educational Quality?~Jaehwan You, Myeongul Jung, Kwanguk Kenny Kim~~conf/ismar/YouJK24
+BigDAS=2026|j:access||1,2026|c:emnlp||1,2026|c:kdd||4,2026|c:miccai||1,2026|c:sac||1,2026|c:wsdm||1,2026|c:www||2,2025|j:inffus||1,2025|j:tkde||1,2025|c:aaai||3,2025|c:cikm||3,2025|c:kdd||4,2025|c:sac||1,2025|c:sigir||3,2025|c:www|W|3,2025|c:www||2,2024|j:csur||1,2024|j:isci||1,2024|j:pacmhci||1,2024|j:tkdd||1,2024|c:aaai||1,2024|c:bigcomp||1,2024|c:cikm||4,2024|c:wsdm||1,2024|c:www|W|4,2024|c:www||2,2024|c:racs||1
+BigDAS~2026~c:emnlp~~SAND: Subjective-Anticipation-Augmented News Recommendation via Dual-Pathway Distillation~Hong-Kyun Bae, Zhenping Jin, Sang-Wook Kim~~conf/emnlp/BaeJK26
+BigDAS~2026~c:kdd~~Accelerating Storage-based Training for Graph Neural Networks~Myung-Hwan Jang, Jeong-Min Park 외 2명~~conf/kdd/JangPKK26
+BigDAS~2026~c:kdd~~HyperGC: Learning Hypergraph Representations via Full Hyperedge Reconstruction and Contrastive Evaluation~David Yoon Suk Kang, So-Bin Jung, Sang-Wook Kim~~conf/kdd/KangJK26
+BigDAS~2026~c:kdd~~RaceMED: A Race-Aware Approach to Accurate and Fair Medication Recommendation~Hojung Shin, Taeri Kim 외 3명~~conf/kdd/ShinKCKK26
+BigDAS~2026~c:kdd~~DIREC: Diffusion-Based Review-Embedding Generation for Accurate Cross-Domain Recommendation~Jiwon Son, Yongjin Kwon, Sang-Wook Kim~~conf/kdd/SonKK26
+BigDAS~2026~c:miccai~~Accurate Reconstruction of the Standard 12-Lead ECG from a Single Lead Based on Inherent Principles of ECG~Dong-Hyuk Seo, Ui Jong Kim 외 4명~~conf/miccai/SeoKJKSK26
+BigDAS~2026~c:wsdm~~Leveraging Retrieval-Augmented Language Models for Accurate Item/Feature Selection in Conversational Recommender Systems~Taeho Kim, Junpyo Kim 외 2명~~conf/wsdm/0003KSK26
+BigDAS~2026~c:www~~SCOUT: Structure-Aware Aspect and Anchor-Count Selection for Node Attribute Augmentation via Positional Information~Dong-Hyuk Seo, Sein Kim 외 3명~~conf/www/SeoKKSK26
+NLPLab=2026|j:bioinformatics||1,2026|j:mj||1,2026|j:titb||1,2026|c:acl|F|3,2026|c:acl||1,2026|c:aied|W|1,2026|c:eacl|F|1,2026|c:emnlp||2,2026|c:iscas||1,2026|c:lak||1,2025|c:aaai||1,2025|c:acl||3,2025|c:emnlp|F|1,2025|c:emnlp||3,2025|c:sigir||1,2025|c:www||1,2024|c:acl||2,2024|c:coling||1,2024|c:emnlp||1,2024|c:emnlp|F|2
+NLPLab~2026~c:acl~~ADVICE: Answer-Dependent Verbalized Confidence Estimation~Ki Jung Seo, Sehun Lim, Taeuk Kim~~conf/acl/SeoLK26
+NLPLab~2026~c:emnlp~~OmniACBench: A Benchmark for Evaluating Context-Grounded Acoustic Control in Omni-Modal Models~Seunghee Kim, Bumkyu Park 외 6명~~conf/emnlp/KimPJLKKKJ26
+NLPLab~2026~c:emnlp~~A Unified Mechanistic Analysis of Knowledge- and Safety-Based Refusals~Yuri Son, Seunghee Kim 외 2명~~conf/emnlp/SonKKK26
+NLPLab~2025~c:aaai~~ESPRESSO: An Effective Approach to Passage Retrieval for High-Quality Conversational Recommender Systems~Taeho Kim, Hyeongjun Jang 외 5명~~conf/aaai/0003JYKLIK25
+NLPLab~2025~c:acl~~ENGinius: A Bilingual LLM Optimized for Plant Construction Engineering~Wooseong Lee, Minseo Kim 외 5명~~conf/acl/LeeKHJLNK25
+NLPLab~2025~c:acl~~When to Speak, When to Abstain: Contrastive Decoding with Abstention~Hyuhng Joon Kim, Youna Kim 외 2명~~conf/acl/KimKLK25
+NLPLab~2025~c:acl~~FCMR: Robust Evaluation of Financial Cross-Modal Multi-Hop Reasoning~Seunghee Kim, Changhyeon Kim, Taeuk Kim~~conf/acl/KimKK25
+NLPLab~2025~c:emnlp~~Beyond Task-Oriented and Chitchat Dialogues: Proactive and Transition-Aware Conversational Agents~Yejin Yoon, Yuri Son 외 6명~~conf/emnlp/YoonSSKCPLK25
+VILab=2026|j:pami||1,2026|j:spl||1,2025|c:cvpr||1,2025|c:iccv||1,2025|c:iclr||1,2024|j:pr||1,2024|c:cvpr||2,2024|c:iclr||1
+VILab~2026~j:pami~~Harnessing Meta-Learning for Controllable Full-Frame Video Stabilization~Muhammad Kashif Ali, Eun Woo Im 외 5명~~journals/pami/AliIKKGLL26
+VILab~2026~j:spl~~Self-Supervised Test-Time Adaptation for Spatio-Temporal Video Super-Resolution~Jihoon Nam, Tae Hyun Kim~~journals/spl/NamK26
+VILab~2025~c:cvpr~~Exposure-slot: Exposure-centric Representations Learning with Slot-in-Slot Attention for Region-aware Exposure Correction~Donggoo Jung, Daehyun Kim 외 2명~~conf/cvpr/JungKW025
+VILab~2025~c:iccv~~IDF: Iterative Dynamic Filtering Networks for Generalizable Image Denoising~Dongjin Kim, Jaekyun Ko 외 2명~~conf/iccv/KimKAK25
+VILab~2025~c:iclr~~Continuous Exposure Learning for Low-light Image Enhancement using Neural ODEs~Donggoo Jung, Daehyun Kim, Tae Hyun Kim~~conf/iclr/JungK025
+VILab~2024~c:cvpr~~Harnessing Meta-Learning for Improving Full-Frame Video Stabilization~Muhammad Kashif Ali, Eun Woo Im 외 2명~~conf/cvpr/AliIK024
+VILab~2024~c:cvpr~~LAN: Learning to Adapt Noise for Image Denoising~Changjin Kim, Tae Hyun Kim, Sungyong Baik~~conf/cvpr/Kim0B24
+VILab~2024~c:iclr~~sRGB Real Noise Modeling via Noise-Aware Sampling with Normalizing Flows~Dongjin Kim, Donggoo Jung 외 2명~~conf/iclr/KimJB024
+SWE=2026|j:axioms||1,2025|j:jss||1,2025|j:pr||2,2025|j:ral||1,2025|j:scirobotics||1,2025|j:tosem||1,2025|j:uais||1,2025|c:sp||1,2024|j:access||3,2024|j:nn||1,2024|j:ral||1,2024|j:trob||1
+SWE~2025~j:scirobotics~~High-speed control and navigation for quadrupedal robots on complex and discrete terrain~Hyeongjun Kim, Hyunsik Oh 외 6명~~journals/scirobotics/KimOPKYJLH25
+SWE~2025~j:tosem~~ZigZagFuzz: Interleaved Fuzzing of Program Options and Files~Ahcheong Lee, Youngseok Choi 외 4명~~journals/tosem/LeeCHKCK25
+SWE~2025~c:sp~~RGFuzz: Rule-Guided Fuzzer for WebAssembly Runtimes~Junyoung Park, Yunho Kim, Insu Yun~~conf/sp/ParkKY25
+SWE~2025~j:jss~~RCFuzzer: Recommendation-based Collaborative Fuzzer~Hyeonmin Mo, Jongmun Yang, Yunho Kim~~journals/jss/MoYK25
+SWE~2025~j:pr~~Recursive reservoir concatenation for salt-and-pepper denoising~In-mo Lee, Yoojeung Kim 외 4명~~journals/pr/LeeKKCYK25
+SWE~2025~j:pr~~DiffFace: Diffusion-based face swapping with facial guidance~Kihong Kim, Yunho Kim 외 6명~~journals/pr/KimKCSNLKL25
+SWE~2025~j:ral~~Learning Fast, Tool-Aware Collision Avoidance for Collaborative Robots~Joonho Lee, Yunho Kim 외 3명~~journals/ral/LeeKKNH25
+SWE~2024~j:trob~~Not Only Rewards but Also Constraints: Applications on Legged Robot Locomotion~Yunho Kim, Hyunsik Oh 외 6명~~journals/trob/KimOLCJJYH24
+MLLab=2026|j:bioinformatics||1,2025|j:bioinformatics||1,2025|c:bmvc||1,2025|c:iccv||1,2024|c:aaai||1,2024|c:cvpr||1,2024|c:icpr||1
+MLLab~2026~j:bioinformatics~~Hierarchical discrete representations for coarse-to-fine protein conformation generation~Seokjun On, Yujin Jeong 외 3명~~journals/bioinformatics/OnJKKK26
+MLLab~2025~c:iccv~~Zero-Shot Compositional Video Learning with Coding Rate Reduction~Heeseok Jung, Jun-Hyeon Bak 외 4명~~conf/iccv/JungBJLAK25
+MLLab~2025~j:bioinformatics~~Structure-guided sequence representation learning for generalizable protein function prediction~Seokjun On, Yujin Jeong, Eun-Sol Kim~~journals/bioinformatics/OnJK25
+MLLab~2025~c:bmvc~~B-RIGHT: Benchmark Re-evaluation for Integrity in Generalized Human-Object Interaction Testing~Yoojin Jang, Junsu Kim 외 5명~~conf/bmvc/JangKKLKBY25
+MLLab~2024~c:aaai~~Structure-Aware Multimodal Sequential Learning for Visual Dialog~Young-Jin Kim, Min-Jun Kim 외 6명~~conf/aaai/KimKAAKHCK24
+MLLab~2024~c:cvpr~~Compositional Video Understanding with Spatiotemporal Structure-based Transformers~Hoyeoung Yun, Jinwoo Ahn 외 2명~~conf/cvpr/YunAKK24
+MLLab~2024~c:icpr~~Clustering-based Image-Text Graph Matching for Domain Generalization~Nokyung Park, Daewon Chae 외 4명~~conf/icpr/ParkCSKKK24
+DNALab=2026|j:bioinformatics||1,2025|j:bib||1,2025|j:biodatamining||1
+DNALab~2026~j:bioinformatics~~DA-BioNER: data augmentation based on few-shot learning and distant supervision for biomedical named entity recognition~Yesol Park, Gyujin Son 외 2명~~journals/bioinformatics/ParkSKR26
+DNALab~2025~j:bib~~DeepMobilome: predicting mobile genetic elements using sequencing reads of microbiomes~Youna Cho, Erin Kim 외 2명~~journals/bib/ChoKKR25
+DNALab~2025~j:biodatamining~~MultiChem: predicting chemical properties using multi-view graph attention network~Heesang Moon, Mina Rho~~journals/biodatamining/MoonR25
+AAIS=2026|c:aaai||1,2024|c:iclr||1,2024|c:nips||1
+AAIS~2026~c:aaai~~On the Information Processing of One-Dimensional Wasserstein Distances with Finite Samples~Cheongjae Jang, Jong-Hyun Won 외 4명~~conf/aaai/JangWJCJN26
+AAIS~2024~c:iclr~~Kernel Metric Learning for In-Sample Off-Policy Evaluation of Deterministic RL Policies~Haanvid Lee, Tri Wahyu Guntara 외 3명~~conf/iclr/LeeG0NK24
+AAIS~2024~c:nips~~Maximum Entropy Inverse Reinforcement Learning of Diffusion Models with Energy-Based Models~Sangwoong Yoon, Himchan Hwang 외 3명~~conf/nips/YoonH0N024
+SecurityLab=2024|j:ict-express||1,2024|j:sensors||1
+SecurityLab~2024~j:sensors~~UnSafengine64: A Safengine Unpacker for 64-Bit Windows Environments and Detailed Analysis Results on Safengine 2.4.0~Seokwoo Choi, Taejoo Chang, Yongsu Park~~journals/sensors/ChoiCP24
+SecurityLab~2024~j:ict-express~~A simple and efficient Distributed Trigger Counting algorithm based on local thresholds~Seokhyun Kim, Giorgia Fattori, Yongsu Park~~journals/ict-express/KimFP24
+MRLab=2026|j:access||1,2026|c:hci||1,2026|c:vr|W|1,2025|j:access||2,2025|j:jcheminf||1,2025|j:tvcg||1,2025|c:hci||1,2024|c:hci||1,2024|c:ismar||1,2024|c:vr|W|1
+MRLab~2026~j:access~~LSTM-Based Estimation of Harmonic Source Equivalent Parameters in Power Systems~Jong-Il Park, Dohan Kim, Chang-Hyun Park~~journals/access/ParkKP26
+MRLab~2026~c:hci~~A Handheld, Light-Adaptive Artwork Viewer Using BRDF-Based Real-Time Relighting~Kyudong Sim, Yohei Ikeda 외 4명~~conf/hci/SimIPSHK26
+MRLab~2025~j:tvcg~~AR Fitness Dog: Effects of a User-Mimicking Interactive Virtual Pet on User Experience and Social Presence in Physical Exercise~Hyeongil Nam, Kisub Lee 외 2명~~journals/tvcg/NamLPK25
+MRLab~2025~j:access~~3D Modeling for Slope Angles and Volume of Underground Conduits Using RGB-D Camera~Seunghan Paek, Sang Hwa Lee 외 2명~~journals/access/PaekLJP25
+MRLab~2025~j:access~~Patch-Wise Analysis and Reconstruction of Large-Scale Floorplan for Digital Twin Modeling~Seunghan Paek, Wonyoung Cho 외 2명~~journals/access/PaekCJP25
+MRLab~2025~j:jcheminf~~CaliciBoost: Performance-driven evaluation of molecular representations for caco-2 permeability prediction~Huong Van Le, Weibin Ren 외 9명~~journals/jcheminf/LeRKYPKHCPYC25
+MRLab~2025~c:hci~~AR-Based Multi-sensory Human Interaction in Rehabilitation: Enhancing User Experience in Exercise~Sangyun Lee, Nahyeon Kong 외 2명~~conf/hci/LeeKAP25
+MRLab~2024~c:ismar~~Watch Buddy: Evaluating the Impact of an Expressive Virtual Agent on Video Consumption Experience in Augmented Reality~Hyeongil Nam, Kisub Lee 외 4명~~conf/ismar/NamLSCPK24
+AlgoLab=2026|j:ieicetd||1
+AlgoLab~2026~j:ieicetd~~Signing-Enhanced Forward-Secure Signatures by Leveraging SNARKs~Junhee Lee, Yixi Li 외 4명~~journals/ieicetd/LeeLJKOP26
+BISLab=2026|j:bioinformatics||1,2026|j:bmcbi||1,2025|j:cbm||1
+BISLab~2026~j:bioinformatics~~StrucPTM: a database of structurally validated protein modifications and their conformational variation~Seonggwang Jeon, Jejoong Yoo 외 2명~~journals/bioinformatics/JeonYJP26
+BISLab~2026~j:bmcbi~~POMS enhances open spectral library search for identification of modified peptides~Younghee Seo, Eunok Paek, Seungjin Na~~journals/bmcbi/SeoPN26
+BISLab~2025~j:cbm~~SAPP: Structure Aware PTM Prediction~Yujin Choo, Seungjin Na, Eunok Paek~~journals/cbm/ChooNP25
+OSDC=2026|j:entcom||1,2026|j:tsc||1,2024|j:jsa||1
+OSDC~2026~j:tsc~~Kafka-Thor: A Kafka-based In-Edge Data Streaming Platform for Enhanced V2X Services~Hyungseok Seo, Hagyeong Lee 외 3명~~journals/tsc/SeoLHRK26
+OSDC~2026~j:entcom~~Metaverse social interactions with virtual avatar using blockchain and personalization~Jihwan Kim, Sungmin Yoo 외 3명~~journals/entcom/KimYKRK26
+OSDC~2024~j:jsa~~Dynamic zone redistribution for key-value stores on zoned namespaces SSDs~Doeun Kim, Jinyoung Kim 외 4명~~journals/jsa/KimKCHRK24
+ACS=2026|c:euromlsys||1,2025|j:pacmnet||1,2025|c:eurosys||1,2024|c:conext||1
+ACS~2026~c:euromlsys~~SwiftNPU: Scalable Shape-Flexible Allocation for Inter-Core Connected NPUs~Gangmin Lee, Wonsup Yoon, Sue Moon~~conf/euromlsys/LeeYM26
+ACS~2025~c:eurosys~~Adios to Busy-Waiting for Microsecond-scale Memory Disaggregation~Wonsup Yoon, Jisu Ok 외 2명~~conf/eurosys/YoonOMK25
+ACS~2025~j:pacmnet~~Secure and Efficient RDMA NIC Cryptography Offloading for Memory Disaggregation~Wonsup Yoon, Sue Moon~~journals/pacmnet/YoonM25
+ACS~2024~c:conext~~Poster: Pushing RDMA into Milliseconds RTT Communication~Jisu Ok, Wonsup Yoon, Sue Moon~~conf/conext/OkYM24
+LRN=2026|j:bjet||1,2025|c:emnlp||1,2025|c:iclr||1,2025|c:nips||2,2024|j:jaihc||1
+LRN~2026~j:bjet~~Teaching presence, social presence and digital literacy in predicting online learning experience in elementary students~Sungyoon Lee, HyeJin Hwang 외 2명~~journals/bjet/LeeHSK26
+LRN~2025~c:emnlp~~Variance Sensitivity Induces Attention Entropy Collapse and Instability in Transformers~Jonghyun Hong, Sungyoon Lee~~conf/emnlp/HongL25
+LRN~2025~c:iclr~~Prediction Risk and Estimation Risk of the Ridgeless Least Squares Estimator under General Assumptions on Regression Errors~Sungyoon Lee, Sokbae Lee~~conf/iclr/LeeL25
+LRN~2025~c:nips~~Prior Forgetting and In-Context Overfitting~Sungyoon Lee~~conf/nips/Lee25
+LRN~2025~c:nips~~How Classifier Features Transfer to Downstream: An Asymptotic Analysis in a Two-Layer Model~Hee Bin Yoo, Sungyoon Lee 외 5명~~conf/nips/YooLJHKLZ25
+LRN~2024~j:jaihc~~Sliced Wasserstein adversarial training for improving adversarial robustness~Woojin Lee, Sungyoon Lee 외 2명~~journals/jaihc/LeeLKL24
+CGR=2026|j:tvcg||1,2026|c:eccv||1,2026|c:siggraph|W|1,2025|j:tog||1,2025|c:ismar||1,2025|c:pg|W|1,2025|c:siggrapha||1,2024|c:eurographics||1
+CGR~2026~j:tvcg~~Neural Motion Path: A Path-Based Authoring System for Pre-Rendered Character Animation~Jiwon Yi, Yoonsang Lee~~journals/tvcg/YiL26
+CGR~2026~c:eccv~~CMDer: Controllable Mode Decomposition-Based Single Motion Synthesis with Diffusion~Junliang Chen, Sihang Chen 외 4명~~conf/eccv/ChenCLGRZ26
+CGR~2026~c:siggraph~W~Learning Surfing-like Balance without Water Simulation~Hauk Nam, Changho Lee, Yoonsang Lee~~conf/siggraph/NamLL26
+CGR~2025~j:tog~~PhysicsFC: Learning User-Controlled Skills for a Physics-Based Football Player Controller~Minsu Kim, Eunho Jung, Yoonsang Lee~~journals/tog/KimJL25
+CGR~2025~c:ismar~~TouchWalker: Real-Time Avatar Locomotion from Touchscreen Finger Walking~Geuntae Park, Jiwon Yi 외 3명~~conf/ismar/ParkYRKL25
+CGR~2025~c:siggrapha~~FreeMusco: Motion-Free Learning of Latent Control for Morphology-Adaptive Locomotion in Musculoskeletal Characters~Minkwan Kim, Yoonsang Lee~~conf/siggrapha/Kim025
+CGR~2025~c:pg~W~B2F: End-to-End Body-to-Face Motion Generation with Style Reference~Bokyung Jang, Eunho Jung, Yoonsang Lee~~conf/pg/JangJL25
+CGR~2024~c:eurographics~~Utilizing Motion Matching with Deep Reinforcement Learning for Target Location Tasks~Jeongmin Lee, Taesoo Kwon 외 2명~~conf/eurographics/0004KS024
+DCC=2026|j:access||2,2026|j:cluster||1,2025|j:cmc||1,2025|j:mms||1,2025|j:tjs||1,2024|j:cluster||1
+DCC~2026~j:access~~Optimizing Cloud Service Efficiency With Infrastructure-Aware Scheduling~Chengzhi Piao, Eunsam Kim, Choonhwa Lee~~journals/access/PiaoKL26
+DCC~2026~j:access~~Expanding the Horizon of Provenance Domains for Smart Contract-Based Workflows~Choonhwa Lee, Yibo Zhang 외 2명~~journals/access/LeeZMK26
+DCC~2026~j:cluster~~Cache-aware stream consolidation in a server cluster for OTT VoD services~Eunsam Kim, Choonhwa Lee~~journals/cluster/KimL26
+DCC~2025~j:cmc~~A Collaborative Broadcast Content Recording System Using Distributed Personal Video Recorders~Eunsam Kim, Choonhwa Lee~~journals/cmc/KimL25
+DCC~2025~j:mms~~Efficient time-extended TV viewing through hybrid data redundancy in networked appliances~Eunsam Kim, Jinsung Kim, Choonhwa Lee~~journals/mms/KimKL25
+DCC~2025~j:tjs~~A hierarchical blockchain architecture for federated learning in edge computing networks~Shuyang Ren, Choonhwa Lee~~journals/tjs/RenL25
+DCC~2024~j:cluster~~Smart flow: a provenance-supported smart contract workflow architecture~Dani Mertens, Jeha Kim 외 3명~~journals/cluster/MertensKXKL24
+ArchLab=2026|j:cal||2,2026|c:asplos||1,2026|c:lctrts||1,2025|j:access||1,2025|c:isca||1,2024|c:micro||1
+ArchLab~2026~c:asplos~~TierX: A Simulation Framework for Multi-tier BCI System Design Evaluation and Exploration~Seunghyun Song, Yeongwoo Jang 외 7명~~conf/asplos/SongJJPKKLYK26
+ArchLab~2026~j:cal~~Accurate and High-Throughput Analog-Digital DNN Acceleration Using Sub-Network Scheduling~Jintae Kim, Byoungjun Jeong 외 4명~~journals/cal/KimJKRPL26
+ArchLab~2026~j:cal~~Speculative Runahead Retrieval for Storage-Intensive Agentic RAG~Junsuk Lee, Dooik Kim 외 2명~~journals/cal/LeeKSL26
+ArchLab~2026~c:lctrts~~FLUX: Frequency Scaling with Layer-wise Utilization for Energy-Efficient NPU Execution (WIP)~Inho Lee, Ky Yeop Lim 외 5명~~conf/lctrts/LeeLKKJLP26
+ArchLab~2025~c:isca~~InfiniMind: A Learning-Optimized Large-Scale Brain-Computer Interface~Yeongwoo Jang, Daye Jung 외 3명~~conf/isca/JangJSLK25
+ArchLab~2025~j:access~~Efficient Image Super-Resolution Using Dynamic Quality Control With Recursive Model Structures~Inho Lee, Jaemin Park 외 5명~~journals/access/LeePLKSLP25
+ArchLab~2024~c:micro~~Rearchitecting a Neuromorphic Processor for Spike-Driven Brain-Computer Interfacing~Hunjun Lee, Yeongwoo Jang 외 3명~~conf/micro/LeeJJSK24
+USecurity=2026|j:asc||1,2025|j:access||1
+USecurity~2026~j:asc~~Machine learning-based detection method for malicious PDF files: A temporal classification approach~Dooseop Choi, TaeGuen Kim 외 2명~~journals/asc/ChoiKKI26
+USecurity~2025~j:access~~Highly Parallel Regular Expression Matching Using a Real Processing-in-Memory System~Jeonghyeon Joo, Hyojune Kim 외 3명~~journals/access/JooKHIK25
+MediaSmith=2025|j:access||2,2025|c:icact||1,2024|j:access||1
+MediaSmith~2025~j:access~~Efficient Inter-Prediction Method Using Reference Frame Accumulation for MPEG G-PCC~Xin Li, Eun-Young Chang 외 2명~~journals/access/LiCCJ25
+MediaSmith~2025~j:access~~Separated Background and Foreground Coding for MPEG Immersive Video Coding~Jaiyoung Oh, Kwan-Jung Oh 외 3명~~journals/access/OhO0LJ25
+MediaSmith~2025~c:icact~~Efficient Atlas Coding Strategy using cropping for Object-based MPEG Immersive Video~Jaiyoung Oh, Xin Li 외 3명~~conf/icact/OhLOLJ25
+MediaSmith~2024~j:access~~Simple Grid-Based Refinement Segmentation Algorithm for MPEG Video-Based Point Cloud Compression~Qiong Jia, Kyutae Kim 외 2명~~journals/access/JiaKLJ24
+CVLab=2026|j:ivc||1,2026|c:aaai||1,2026|c:cvpr||1,2026|c:eccv||1,2026|c:icpr||2,2025|c:elinfocom||1,2025|c:iccv||2,2025|c:sigir||1,2024|c:cvpr||1,2024|c:eccv||1,2024|c:icpr||2,2024|c:mm||1
+CVLab~2026~c:aaai~~GPGS: Consistent 3D Object Removal via Geometry-Aware 3D Inpainting and Projected Image Refinement in 3D Gaussian Splatting~Yongjoon Lee, Donghyeon Cho~~conf/aaai/LeeC26a
+CVLab~2026~c:cvpr~~3D Gaussian Splatting at Arbitrary Resolutions with Compact Proxy Anchors~Mingyun Jeong, Seongro Yoon 외 2명~~conf/cvpr/JeongYBC26
+CVLab~2026~c:eccv~~High-Resolution Artwork Outpainting with Global Blueprint Guidance and Layout Control~Junha Kim, Hyunjoon Park, Donghyeon Cho~~conf/eccv/KimPC26
+CVLab~2025~c:iccv~~Progressive Artwork Outpainting Via Latent Diffusion Models~Dae-Young Song, Jung-Jae Yu, Donghyeon Cho~~conf/iccv/SongYC25
+CVLab~2025~c:iccv~~Early Timestep Zero-Shot Candidate Selection for Instruction-Guided Image Editing~Joowon Kim, Ziseok Lee 외 5명~~conf/iccv/KimLCJJKY25
+CVLab~2025~c:sigir~~MELON: Learning Multi-Aspect Modality Preferences for Accurate Multimedia Recommendation~Dongho Jeong, Taeri Kim 외 2명~~conf/sigir/JeongKCK25
+CVLab~2024~c:cvpr~~CORE-MPI: Consistency Object Removal with Embedding MultiPlane Image~Donggeun Yoon, Donghyeon Cho~~conf/cvpr/YoonC24
+CVLab~2024~c:eccv~~Probabilistic Weather Forecasting with Deterministic Guidance-Based Diffusion Model~Donggeun Yoon, Minseok Seo 외 3명~~conf/eccv/YoonSKCC24
+SSLab=2026|j:di||1,2026|c:dac||1,2026|c:infocom||1,2025|j:csm||1,2025|c:ccs||1,2024|j:access||1,2024|c:asiaccs||1
+SSLab~2026~c:dac~~Semi-Virtual Addressing to Enhance Memory Safety on Microcontrollers~Unjang Yeo, Kyeongwoo Park, Yeongpil Cho~~conf/dac/YeoPC26
+SSLab~2026~c:infocom~~Practical VPN Fingerprinting using Coarse Inference of Field Specifications in Data Channels~Taewook Kim, Jinhwan Kim 외 2명~~conf/infocom/KimKLC26
+SSLab~2026~j:di~~A forensic artifact survey of conversational AI services and AI agent browsers across multiple platforms~Wonjun Ma, Kyeongwoo Park 외 2명~~journals/di/MaPHC26
+SSLab~2025~c:ccs~~BASTAG: Byte-level Access Control on Shared Memory using ARM Memory Tagging Extension~Junseung You, Jiwon Seo 외 3명~~conf/ccs/YouSLCP25
+SSLab~2025~j:csm~~IBN-ZTSA: AI-IBN for Zero Touch Service Automation of B5G Terrestrial and Non-Terrestrial Networks~Khizar Abbas, Yeongpil Cho 외 5명~~journals/csm/AbbasCANYHS25
+SSLab~2024~j:access~~Enhancing a Lock-and-Key Scheme With MTE to Mitigate Use-After-Frees~Inyoung Bang, Martin Kayondo 외 4명~~journals/access/BangKYKCP24
+SSLab~2024~c:asiaccs~~AIMFuzz: Automated Function-Level In-Memory Fuzzing on Binaries~Taewook Kim, Seokhyun Hong, Yeongpil Cho~~conf/asiaccs/KimHC24
+WM=2026|j:access||3,2026|j:jss||1,2026|j:tgcn||1,2026|c:emnlp||1,2025|j:access||6,2024|j:access||3
+WM~2026~c:emnlp~~Peeling the Matryoshka: Extracting Ontological Structure from Retrieval Embeddings~Eunchan Kim, Inwhee Joe~~conf/emnlp/KimJ26
+WM~2026~j:access~~Arc Detection and Severity Analysis for Plasma Etching Processes~Doochan Ko, Daniel Jin Hun Kim 외 2명~~journals/access/KoKWJ26
+WM~2026~j:access~~Image Classification and Explainability Analysis Using GPU-Based CUDA-Q Hybrid Quantum Neural Networks~Sieun Kim, Inwhee Joe~~journals/access/KimJ26a
+WM~2026~j:access~~A Model-Agnostic AST-Based Framework for Evaluating Structural Reliability in LLM Code Generation~Jieun Lee, Inwhee Joe~~journals/access/LeeJ26a
+WM~2026~j:jss~~Integrating domain knowledge and large language models for automatic generation of function block-based PLC logic in maritime systems~Hyoseong Hwang, Jonggu Kang, Inwhee Joe~~journals/jss/HwangKJ26
+WM~2025~j:access~~Explanatory LSTM-AE-Based Anomaly Detection for Time Series Data in Marine Transportation~Zhan Wang, Mwamba Kasongo Dahouda 외 2명~~journals/access/WangDHJ25
+WM~2025~j:access~~A Dialogue Response Generation Model With Latent Variable Modeling and LWE Attention Based on the VW-BLEU Evaluation Metric~Jongwon Lee, Inwhee Joe~~journals/access/LeeJ25a
+WM~2025~j:access~~Enhancing Maritime Data Integration for Platform Services With Sequence-to-Sequence Models and Statistical Refinement~Hyoseong Hwang, Richard Wong 외 3명~~journals/access/HwangWLKJ25
+DILab=2026|j:aei||1,2026|j:iot||1,2026|j:tcbb||1,2026|c:aaai||1,2026|c:acl||1,2026|c:dasfaa||1,2026|c:fat||1,2026|c:kdd||2,2026|c:pakdd||2,2026|c:sac||1,2026|c:smc||4,2026|c:wacv||2,2025|j:ijcv||1,2025|j:iot||1,2025|j:urbaninformatics||1,2025|c:acl|F|1,2025|c:cikm||2,2025|c:cscw|W|3,2025|c:dasfaa||3,2025|c:emnlp|F|1,2025|c:ijcai||1,2025|c:ir-rag||1,2025|c:naacl||1,2025|c:pakdd||4,2025|c:www|W|1,2024|j:eaai||1,2024|j:fgcs||1,2024|j:ieicetd||1,2024|j:inffus||1,2024|j:pami||1,2024|c:aaai||1,2024|c:cikm||2,2024|c:coling||2,2024|c:cscw|W|1,2024|c:dasfaa||1,2024|c:eacl|F|2,2024|c:emnlp|F|1,2024|c:iclr||2,2024|c:sigir||1
+DILab~2026~c:aaai~~EdgeMTSC: A Lightweight Large-Kernel ConvNet for Multivariate Time Series Classification~Xueyi Zhou, Zhenyu Li, Dong-Kyu Chae~~conf/aaai/ZhouLC26
+DILab~2026~c:acl~~Emotion-Wheel-Guided Audio-Referred Text Representation for Multimodal Emotion Recognition in Conversation~Eunseon Seong, Harim Lee 외 3명~~conf/acl/SeongLKKC26
+DILab~2026~c:kdd~~Stabilizing Causal Structure Learning under Heteroscedasticity: Analysis and Mitigation of Optimization Failures~Eunjung Choi, Seonggyeom Kim, Dong-Kyu Chae~~conf/kdd/ChoiKC26
+DILab~2026~c:kdd~~Causal Structure-guided Distributionally Robust Optimization under Domain Shifts~Seonggyeom Kim, Eunjung Choi, Dong-Kyu Chae~~conf/kdd/KimCC26
+DILab~2025~j:ijcv~~P2P: Part-to-Part Motion Cues Guide a Strong Tracking Framework for LiDAR Point Clouds~Jiahao Nie, Fei Xie 외 4명~~journals/ijcv/NieXZZCH25
+DILab~2025~c:cikm~~Towards Robust Continual Test-Time Adaptation via Neighbor Filtration~Taki Hasan Rafi, Amit Agarwal 외 2명~~conf/cikm/RafiAPC25
+DILab~2025~c:cikm~~Waypoint POI Recommendation for Vehicle Navigation Services using Hierarchical Graphs and Contrastive Learning~Jongsoo Lee, Heejun Shin 외 2명~~conf/cikm/LeeSKC25
+DILab~2025~c:ijcai~~What If LLMs Can Smell: A Prototype~Xueyi Zhou, Qi Lu, Dong-Kyu Chae~~conf/ijcai/ZhouLC25
+AILab=2026|j:ijon||1,2026|c:acl|F|1,2026|c:acl||1,2026|c:cvpr||1,2026|c:emnlp||2,2025|j:access||2,2025|c:emnlp|F|1,2025|c:icml||1,2025|c:nips||1,2025|c:sac||3,2024|j:access||3,2024|j:aisy||1,2024|j:csse||1,2024|j:sensors||1,2024|c:emnlp||1,2024|c:naacl||1,2024|c:sac||1
+AILab~2026~c:acl~~TH-RAG : Topic-Based Hierarchical Knowledge Graphs for Robust Multi-hop Reasoning in Graph-based RAG Systems~JungHyoun Kim, Soohyeong Kim 외 3명~~conf/acl/KimKHPC26
+AILab~2026~c:cvpr~~Thinking Diffusion: Penalize and Guide Visual-Grounded Reasoning in Diffusion Multimodal Language Models~Keuntae Kim, Mingyu Kang, Yong Suk Choi~~conf/cvpr/KimKC26
+AILab~2026~c:emnlp~~Retrieval-Augmented Generation with Retrieval-optimized TRA Structure~JungHyoun Kim, Soohyeong Kim 외 3명~~conf/emnlp/KimKHPC26
+AILab~2026~c:emnlp~~Keeping Eyes on the Image: Dynamic Visual Attention Recalibration for Vision-Language Reasoning~Yuna Jeong, Junhyeong Park 외 4명~~conf/emnlp/JeongPKSKC26
+AILab~2025~c:icml~~Editable Noise Map Inversion: Encoding Target-image into Noise For High-Fidelity Image Manipulation~Mingyu Kang, Yong Suk Choi~~conf/icml/KangC25
+AILab~2025~c:nips~~CLAWS: Creativity detection for LLM-generated solutions using Attention Window of Sections~Keuntae Kim, Eunhye Jeong 외 3명~~conf/nips/KimJLYC25
+AILab~2024~c:emnlp~~XDetox: Text Detoxification with Token-Level Toxicity Explanations~Beomseok Lee, Hyunwoo Kim 외 2명~~conf/emnlp/LeeKKC24
+AILab~2024~c:naacl~~Is Prompt Transfer Always Effective? An Empirical Study of Prompt Transfer for Question Answering~Minji Jung, Soyeon Park 외 2명~~conf/naacl/JungPSC24
+DBLab=2025|j:jits||1,2025|c:cogsci||1,2024|j:access||1,2024|j:csse||1,2024|j:imwut||1
+DBLab~2025~c:cogsci~~The effect of physical and psychological distances in everyday memory retrieval across older and young adults~Sunwoo Moon, Jaehyuk Cha, Hyungwook Yim~~conf/cogsci/MoonCY25
+DBLab~2025~j:jits~~A framework of transportation mode detection for people with mobility disability~Jiwoong Heo, Sungjin Hwang 외 5명~~journals/jits/HeoHMYKCK25
+DBLab~2024~j:imwut~~Transportation Mode Detection Technology to Predict Wheelchair Users' Life Satisfaction in Seoul, South Korea~Sungjin Hwang, Jiwoong Heo 외 6명~~journals/imwut/HwangHCMLKCK24
+DBLab~2024~j:access~~Data Placement Through Clustering Sequential Writes and Isolating Cold Pages for Write Amplification Reduction in NAND Flash Memory~Seungsu Baik, Taehwa Lee, Jaehyuk Cha~~journals/access/BaikLC24
+DBLab~2024~j:csse~~An Artificial Intelligence-Based Framework for Fruits Disease Recognition Using Deep Learning~Irfan Haider, Muhammad Attique Khan 외 3명~~journals/csse/HaiderKNKC24
+HYUDataLab=2026|j:pvldb||1,2026|c:aaai||1,2026|c:kdd||2,2025|j:kbs||1,2025|j:pacmmod||1,2025|c:aaai||1,2025|c:cikm||1,2025|c:kdd||1,2025|c:sigir||1,2025|c:www||1,2024|c:www||1
+HYUDataLab~2026~j:pvldb~~CREST: Approximate k-Clique Counting in Real-World Networks via Refinement of Star-Based Sample Space~Yehyun Nam, Jihoon Jang 외 3명~~journals/pvldb/NamJPNK26
+HYUDataLab~2026~c:aaai~~ProgRAG: Hallucination-Resistant Progressive Retrieval and Reasoning over Knowledge Graphs~Minbae Park, Hyemin Yang 외 3명~~conf/aaai/ParkYKPK26
+HYUDataLab~2026~c:kdd~~Trajectory-Aware Clinical Risk Prediction via Severity-Grounded Knowledge Graphs and Retrieval-Augmented Generation~Kyunghoon Jeon, Youmin Ko 외 2명~~conf/kdd/JeonKJK26
+HYUDataLab~2026~c:kdd~~RaceMED: A Race-Aware Approach to Accurate and Fair Medication Recommendation~Hojung Shin, Taeri Kim 외 3명~~conf/kdd/ShinKCKK26
+HYUDataLab~2025~j:pacmmod~~Efficient Defective Clique Enumeration and Search with Worst-Case Optimal Search Space~Jihoon Jang, Yehyun Nam 외 2명~~journals/pacmmod/JangNPK25
+HYUDataLab~2025~c:aaai~~HI-DR: Exploiting Health Status-Aware Attention and an EHR Graph+ for Effective Medication Recommendation~Taeri Kim, Jiho Heo 외 2명~~conf/aaai/KimHKK25
+HYUDataLab~2025~c:cikm~~DYCOR: Capturing Hidden Stock Relationships for Stock Trend Prediction~Kangmin Choi, Geon Shin 외 2명~~conf/cikm/ChoiSYK25
+HYUDataLab~2025~c:kdd~~STARLINE: Contrastive Learning with Modality-Aware Graph Refinement for Effective Multimedia Recommendation~Taeri Kim, Sohee Ban 외 2명~~conf/kdd/KimBKK25
+DJKim=2026|j:access||1,2026|j:cviu||1,2026|c:cvpr||3,2025|c:aaai||1,2025|c:cvpr||1,2025|c:mm||3,2025|c:nips||1,2024|j:access||1,2024|c:cvpr|W|1,2024|c:emnlp||1
+DJKim~2026~c:cvpr~~SAIL: Similarity-Aware Guidance and Inter-Caption Augmentation-based Learning for Weakly-Supervised Dense Video Captioning~Ye-Chan Kim, SeungJu Cha 외 4명~~conf/cvpr/KimCKJKK26
+DJKim~2026~c:cvpr~~Follow the Saliency: Supervised Saliency for Retrieval-augmented Dense Video Captioning~Seung Hee Choi, MinJu Jeon 외 3명~~conf/cvpr/ChoiJOLK26
+DJKim~2026~c:cvpr~~Adaptive Auxiliary Prompt Blending for Target-Faithful Diffusion Generation~Kwanyoung Lee, SeungJu Cha 외 4명~~conf/cvpr/LeeCAOKK26
+DJKim~2025~c:aaai~~ViPCap: Retrieval Text-Based Visual Prompts for Lightweight Image Captioning~Taewhan Kim, Soeun Lee 외 2명~~conf/aaai/KimLKK25
+DJKim~2025~c:cvpr~~VerbDiff: Text-Only Diffusion Models with Enhanced Interaction Awareness~SeungJu Cha, Kwanyoung Lee 외 3명~~conf/cvpr/0001LKOK25
+DJKim~2025~c:mm~~SIDA: Synthetic Image Driven Zero-shot Domain Adaptation~Ye-Chan Kim, SeungJu Cha 외 3명~~conf/mm/Kim0KKK25
+DJKim~2025~c:mm~~SynC: Synthetic Image Caption Dataset Refinement with One-to-many Mapping for Zero-shot Image Captioning~Si-Woo Kim, MinJu Jeon 외 4명~~conf/mm/KimJKLKK25
+DJKim~2025~c:mm~~CatchPhrase: EXPrompt-Guided Encoder Adaptation for Audio-to-Image Generation~Hyunwoo Oh, SeungJu Cha 외 3명~~conf/mm/Oh0LKK25
+Baik=2026|j:kbs||1,2026|c:cvpr||1,2026|c:eccv||2,2026|c:www||1,2025|j:access||1,2025|j:kbs||1,2025|c:aaai||1,2025|c:iclr||2,2025|c:wacv||1,2024|j:pami||1,2024|j:pr||1,2024|j:spl||1,2024|c:cvpr||1,2024|c:eccv||1,2024|c:iclr||1
+Baik~2026~c:cvpr~~Anomaly as Non-Conformity via Training-Free Graph Laplacian Energy Minimization~Jungwook Seo, Minjeong Kim 외 3명~~conf/cvpr/SeoKLSB26
+Baik~2026~c:eccv~~Training-Free Task Classification for Multi-task Model Merging~Jungyong Son, Jinwook Jung, Sungyong Baik~~conf/eccv/SonJB26
+Baik~2026~c:eccv~~Learning to Recover Task Experts from a Multi-task Merged Model~Jinwook Jung, Taegyu Kim 외 2명~~conf/eccv/JungKJB26
+Baik~2026~c:www~~BiasEdit: A Training-Free Bias-Detect-and-Edit Framework for Learning Fair Visual Classifiers~Jungwook Seo, Yoonsik Park 외 2명~~conf/www/SeoPLB26
+Baik~2025~c:aaai~~SeeDiff: Off-the-Shelf Seeded Mask Generation from Diffusion Models~Joon Hyun Park, Kumju Jo, Sungyong Baik~~conf/aaai/ParkJB25
+Baik~2025~c:iclr~~Mitigating Parameter Interference in Model Merging via Sharpness-Aware Fine-Tuning~Yeoreum Lee, Jinwook Jung, Sungyong Baik~~conf/iclr/LeeJB25
+Baik~2025~c:iclr~~Find A Winning Sign: Sign Is All We Need to Win the Lottery~Junghun Oh, Sungyong Baik, Kyoung Mu Lee~~conf/iclr/OhBL25
+Baik~2024~j:pami~~Learning to Learn Task-Adaptive Hyperparameters for Few-Shot Learning~Sungyong Baik, Myungsub Choi 외 3명~~journals/pami/BaikCCKL24
+HCC=2026|j:access||1,2026|c:aaai||1,2026|c:chi|W|1,2026|c:chi||3,2025|j:ijcv||1,2025|j:ijhci||1,2025|c:chi||1,2025|c:cikm||1,2025|c:coling||1,2025|c:sac||1,2024|j:imwut||1,2024|j:pacmhci||2,2024|c:acl|F|1,2024|c:chi||1,2024|c:cscw|W|1,2024|c:eccv||1,2024|c:emnlp||1,2024|c:hic|W|1
+HCC~2026~c:aaai~~TRIPLE: Theory-Driven Integration of Planned and Habitual Behaviors for LLM-based Personalization~Taehyung Noh, Seungwan Jin 외 2명~~conf/aaai/NohJYH26
+HCC~2026~c:chi~~QuerySwitch: Supporting the Design Process by Balancing Vagueness through Large Language Models~Myungjin Kim, Bogoan Kim, Kyungsik Han~~conf/chi/KimKH26
+HCC~2026~c:chi~~LAPS: Automating Hypothesis-Driven Statistical Analysis of Public Survey Using Large Language Models~Jaehoon Kim, Dayoung Jeong 외 4명~~conf/chi/KimJSKKH26
+HCC~2026~c:chi~~"Can LLMs Persuade Humans with Deception?": From a Deceptive Strategy Taxonomy to a Large-Scale Empirical Study~Haein Yeo, Seungwan Jin 외 7명~~conf/chi/YeoJNSKHCHH26
+HCC~2025~j:ijcv~~ICEv2: Interpretability, Comprehensiveness, and Explainability in Vision Transformer~Hoyoung Choi, Seungwan Jin, Kyungsik Han~~journals/ijcv/ChoiJH25
+HCC~2025~c:chi~~"I Don't Know Why I Should Use This App": Holistic Analysis on User Engagement Challenges in Mobile Mental Health~Seungwan Jin, Bogoan Kim, Kyungsik Han~~conf/chi/JinKH25
+HCC~2025~c:cikm~~Externalizing Social-Cognitive Structures for User Modeling: Toward Theory-Driven Profiling with LLMs~Taehyung Noh, Seungwan Jin 외 2명~~conf/cikm/NohJYH25
+HCC~2024~j:imwut~~PRECYSE: Predicting Cybersickness using Transformer for Multimodal Time-Series Sensor Data~Dayoung Jeong, Kyungsik Han~~journals/imwut/JeongH24
+LeeKY=2026|j:cluster||1,2026|j:tcc||1,2026|c:IEEEcloud||1,2026|c:ccgrid|W|1,2026|c:ccgrid||1,2025|c:hpdc||1,2025|c:wosc||1,2024|c:ccgrid||2,2024|c:www||1
+LeeKY~2026~j:cluster~~Predicting CNN training latency on cloud GPUs without disclosing model architecture~Yoonseo Hur, Sungjae Lee 외 2명~~journals/cluster/HurLKL26
+LeeKY~2026~j:tcc~~Pygration : Workload-Aware Live Migratable Cloud Instance Detector for Python Runtime~Soohyuk Lee, Junho Lim, Kyungyong Lee~~journals/tcc/LeeLL26
+LeeKY~2026~c:IEEEcloud~~Ding-Dong Ditch: Peeking Into Spot Instance Availability~Kyumin Kim, Moohyun Song 외 2명~~conf/IEEEcloud/KimSKL26
+LeeKY~2026~c:ccgrid~~Orchestrating WASM-Based MCP Tool Runtimes for AI Agents Across Edge-Cloud Continuum~Moohyun Song, Hayoung Kim 외 3명~~conf/ccgrid/SongKLSL26
+LeeKY~2025~c:hpdc~~Multi-Node Spot Instances Availability Score Collection System~Sungkyu Cheon, Kyumin Kim 외 3명~~conf/hpdc/CheonKKSL25
+LeeKY~2024~c:www~~Making Cloud Spot Instance Interruption Events Visible~Kyunghwan Kim, Kyungyong Lee~~conf/www/KimL24
+LeeKY~2024~c:ccgrid~~Workload-Aware Live Migratable Cloud Instance Detector~Junho Lim, Kyunghwan Kim, Kyungyong Lee~~conf/ccgrid/LimKL24
+LeeKY~2024~c:ccgrid~~CNN Training Latency Prediction Using Hardware Metrics on Cloud GPUs~Yoonseo Hur, Kyungyong Lee~~conf/ccgrid/HurL24
+IMC=2026|c:aaai||1,2026|c:kdd||1,2025|j:adhoc||1,2025|c:chi|W|1,2024|j:imwut||1,2024|j:iotj||2,2024|c:ictc||1
+IMC~2026~c:aaai~~Enabling Delayed-Full Charging Through Transformer-Based Real-Time-to-Departure Modeling for EV Battery Longevity~Yonggeon Lee, Jibin Hwang 외 3명~~conf/aaai/LeeHKSN26
+IMC~2026~c:kdd~~BulkShield: A Proactive Framework for Detecting Bulk Refund Booking in Ticketing Systems~Seungyoung Shin, Donggeun Oh 외 4명~~conf/kdd/ShinOJNJN26
+IMC~2025~j:adhoc~~JamBIT: RL-based framework for disrupting adversarial information in battlefields~Muhammad Salman, Taehong Lee 외 4명~~journals/adhoc/SalmanLHYKN25
+IMC~2025~c:chi~W~Investigating User Perceptions to Mitigate Dropout in Longitudinal Passive Sensing Studies~Alfred Malengo Kondoro, Yonggeon Lee 외 2명~~conf/chi/KondoroLSN25
+IMC~2024~j:imwut~~Extending EV Battery Lifetime: Digital Phenotyping Approach for Departure Time Prediction~Yonggeon Lee, Woojin Song 외 2명~~journals/imwut/LeeSSN24
+IMC~2024~j:iotj~~Design of Contextual Filtered Features for Better Smartphone-User Receptivity Prediction~Jumabek Alikhanov, Panyu Zhang 외 2명~~journals/iotj/AlikhanovZNK24
+IMC~2024~j:iotj~~SOSW: Stress Sensing With Off-the-Shelf Smartwatches in the Wild~Kobiljon Toshnazarov, Uichin Lee 외 4명~~journals/iotj/ToshnazarovLKMNN24
+IMC~2024~c:ictc~~Critical Node Detection with Reinforcement Learning~Taehong Lee, Hyungkook Oh, Youngtae Noh~~conf/ictc/LeeON24
+IDSL=2026|j:aei||1,2026|j:kbs||2,2026|c:emnlp||4,2026|c:www||1,2025|j:kbs||1,2025|c:acl|F|1,2025|c:naacl|F|1,2024|j:eswa||1,2024|j:kbs||1,2024|c:coling||1,2024|c:emnlp|F|1
+IDSL~2026~c:emnlp~~ESGPT: A Data-Centric ESG Language Model with Unified Instruction and Benchmark Resources~Jaeyoung Lee, Misuk Kim~~conf/emnlp/LeeK26
+IDSL~2026~c:emnlp~~Bridging Time Series and Language via Query-Adaptive Multi-Granularity Routing for Temporal Reasoning~Hyuna Jeon, Jaeyoung Lee, Misuk Kim~~conf/emnlp/JeonLK26
+IDSL~2026~c:emnlp~~PRICE: Preemptive Confidence Estimation in LLMs via Internal Representations~Jonghak Jang, Misuk Kim~~conf/emnlp/JangK26
+IDSL~2026~c:emnlp~~Ontology-Based Knowledge Graphs for Industrial Standards with Scope-Aware Logical Rule Structuring~Jiin Park, Hyuna Jeon 외 2명~~conf/emnlp/ParkJLK26
+IDSL~2026~c:www~~BIND: A Bidirectionally Aligned Next-token Denoising Framework for Fast and Lightweight Deobfuscation of Harmful Web Text~Jinwoo Jung, Misuk Kim~~conf/www/JungK26
+IDSL~2026~j:kbs~~A scalable unsupervised framework for multi-aspect labeling of multilingual and multi-domain review data~Jiin Park, Misuk Kim~~journals/kbs/ParkK26
+IDSL~2026~j:kbs~~RTKD: Responsive Teacher Knowledge Distillation with heterogeneous students~Geonyeong Son, Misuk Kim~~journals/kbs/SonK26
+IDSL~2025~j:kbs~~Multi-level prompting: Enhancing model performance through hierarchical instruction integration~Geonyeong Son, Misuk Kim~~journals/kbs/SonK25
+HongSN=2026|j:iotj||3,2026|j:twc||1,2026|c:icc|W|1,2026|c:vtc||3,2025|j:iotj||1,2025|j:tcom||1,2025|j:tnn||2,2025|j:tvt||1,2025|j:twc||1,2025|c:apccas||1,2025|c:ieeecai||1,2025|c:smacd||1,2025|c:vtc||1,2025|c:wcnc||1,2024|j:access||1,2024|j:tnn||1,2024|j:twc||1,2024|c:globecom|W|1,2024|c:spawc||1,2024|c:vtc||1
+HongSN~2026~j:twc~~Piecewise Beam Training and Channel Estimation for RIS-Aided Near-Field Communications~Jeongjae Lee, Songnam Hong~~journals/twc/LeeH26
+HongSN~2026~j:iotj~~QIPPO/CA: A Quantized Communication-Efficient MARL Framework for Fully Distributed Channel Access in Next-Generation Wireless Networks~Sungweon Hong, Yeonseo Jeong 외 2명~~journals/iotj/HongJHH26
+HongSN~2025~j:tcom~~Near-Field Channel Estimation for XL-RIS Assisted Multi-User XL-MIMO Systems: Hybrid Beamforming Architectures~Jeongjae Lee, Hyeonjin Chung 외 3명~~journals/tcom/LeeCCKH25
+HongSN~2025~j:tnn~~On Practical Robust Reinforcement Learning: Adjacent Uncertainty Set and Double-Agent Algorithm~Ukjo Hwang, Songnam Hong~~journals/tnn/HwangH25
+HongSN~2025~j:tnn~~FedLSC: Improving Communication Efficiency and Robustness in Federated Learning With Stragglers and Adversaries~Hyeong-Gun Joo, Songnam Hong, Dong-Joon Shin~~journals/tnn/JooHS25
+HongSN~2025~j:twc~~Near-Field LoS/NLoS Channel Estimation for RIS-Aided MU-MIMO Systems: Piece-Wise Low-Rank Approximation Approach~Jeongjae Lee, Songnam Hong~~journals/twc/LeeH25
+HongSN~2024~j:tnn~~Online Multikernel Learning Method via Online Biconvex Optimization~Songnam Hong~~journals/tnn/Hong24
+HongSN~2024~j:twc~~Efficient Multi-User Channel Estimation for RIS-Aided mmWave Systems Using Shared Channel Subspace~Hyeonjin Chung, Songnam Hong, Sunwoo Kim~~journals/twc/ChungHK24
+ESOC=2026|j:access||2,2026|c:icaiic||1,2026|c:islped||1,2025|j:cal||1,2025|c:coolchips||1,2024|j:access||1,2024|c:iccd||1
+ESOC~2026~j:access~~SpinOut: Enhanced Rotation-Based Quantization for LLM by Outlier Injection~Sangki Park, Ki-Seok Chung~~journals/access/ParkC26a
+ESOC~2026~j:access~~MBA: Efficient Hardware Accelerator for MXFP4 Quantization via Learnable Block-Wise Affine Transformation~Sangki Park, Chanhoon Kim 외 3명~~journals/access/ParkKRLC26
+ESOC~2026~c:islped~~TiMM-ViT: Token-Importance-Aware Token Merging with Multi-Exit Training and an FPGA-based Vision Transformer Accelerator for Image Classific~Soomin Rho, Sangki Park 외 4명~~conf/islped/RhoPPKSC26
+ESOC~2026~c:icaiic~~One-Shot Training for Reduction of Performance Variance in LLM Rotation Quantization~Sangki Park, Chanhoon Kim, Ki-Seok Chung~~conf/icaiic/ParkKC26
+ESOC~2025~j:cal~~HPN-SpGEMM: Hybrid PIM-NMP for SpGEMM~Kwangrae Kim, Ki-Seok Chung~~journals/cal/KimC25
+ESOC~2025~c:coolchips~~Hope: An Efficient Accelerator With Head-Wise Overlap Processing for Sparse Attention in Vision Transformer~Jihyeon Heo, Soomin Rho 외 2명~~conf/coolchips/HeoRKC25
+ESOC~2024~j:access~~CAMPuS: Concurrent Acceleration of Memory Access and Parallel Processing in Near-Memory SpMV Architecture~Kwangrae Kim, Ki-Seok Chung~~journals/access/KimC24f
+ESOC~2024~c:iccd~~FloatMax: An Efficient Accelerator for Transformer-Based Models Exploiting Tensor-Wise Adaptive Floating-Point Quantization~Seoho Chung, Kwangrae Kim 외 3명~~conf/iccd/ChungKRKC24
+SongYH=2025|c:ictc||1,2024|j:taco||1,2024|c:micro||1
+SongYH~2025~c:ictc~~LOL: Learning with One Lightweight Sensor-Aware Predictive Model For Sleep Quality~Ja Hyeob Koo, Yong Ho Song 외 3명~~conf/ictc/KooSSLL25
+SongYH~2024~c:micro~~BABOL: A Software-Defined NAND Flash Controller~Kibin Park, Alberto Lerner 외 5명~~conf/micro/ParkLLBSCC24
+SongYH~2024~j:taco~~ISP Agent: A Generalized In-storage-processing Workload Offloading Framework by Providing Multiple Optimization Opportunities~Seokwon Kang, Jongbin Kim 외 6명~~journals/taco/KangKLLSJSP24
+ChangJH=2026|j:csl||5,2026|j:spl||4,2026|c:aaai||1,2026|c:emnlp||2,2026|c:iclr||1,2026|c:interspeech||11,2025|j:dsp||1,2025|j:spl||4,2025|c:asru||2,2025|c:icassp||6,2025|c:interspeech||5,2025|c:nips||1,2024|j:access||1,2024|j:spl||3,2024|j:taslp||3,2024|c:icassp||5,2024|c:iclr||1,2024|c:icml||1,2024|c:interspeech||13,2024|c:slt||1
+ChangJH~2026~c:aaai~~OnEDIT: Online Editing with Decoupled Implicit Task for Large Language Models~Chae-Won Lee, Jae-Hong Lee 외 2명~~conf/aaai/LeeLKC26
+ChangJH~2026~c:emnlp~~Gated Contrastive Decoding via Local Candidate Geometry for Audio-Visual Speech Recognition~Da-Hee Yang, Joon-Hyuk Chang~~conf/emnlp/YangC26
+ChangJH~2026~c:emnlp~~HarmoLoRA: Commit-Stage Update Admission in Low-Rank Adaptation for Continual Speech Recognition~Ye-Eun Ko, Ji-Eun Choi 외 2명~~conf/emnlp/KoCKC26
+ChangJH~2026~c:iclr~~Physics-Informed Audio-Geometry-Grid Representation Learning for Universal Sound Source Localization~Min-Sang Baek, Gyeong-Su Kim 외 2명~~conf/iclr/BaekKKC26
+ChangJH~2026~c:interspeech~~Context-Adaptive Automated Audio Captioning with Symmetric Dual-MoE and Dynamic Reward Routing~Seyun Ahn, Joon-Hyuk Chang~~conf/interspeech/AhnC26
+ChangJH~2026~c:interspeech~~SPARK: Efficient Audio-Text Matching for User-Defined Keyword Spotting via Spiking Neural Networks~Seung-Yeop Baek, Sangho Han, Joon-Hyuk Chang~~conf/interspeech/BaekHC26
+ChangJH~2026~c:interspeech~~SpkGuideDOA: Speaker-wise Representation Guidance for Multiple Moving Speaker Localization~Yongseok Choi, Davin Kim, Joon-Hyuk Chang~~conf/interspeech/ChoiKC26
+ChangJH~2026~c:interspeech~~Branch-wise Complementary Attention for Acoustic Scene Classification~Seung-Gyu Han, Jinwoo Jung 외 3명~~conf/interspeech/HanJBCC26
+AIHA=2026|j:cal||1,2026|c:eacl|F|1,2026|c:hpca||1,2025|c:IEEEpact||1,2025|c:aaai||1,2025|c:acl|F|1,2025|c:iccv||2,2025|c:micro||1,2025|c:nips||1,2024|j:access||2,2024|c:acl||1,2024|c:acl|F|1,2024|c:asap||1,2024|c:cvpr|W|1,2024|c:elinfocom||2,2024|c:emnlp||1,2024|c:hpca||1,2024|c:micro||1
+AIHA~2026~c:hpca~~PIMphony: Overcoming Bandwidth and Capacity Inefficiency in PIM-Based Long-Context LLM Inference System~Hyucksung Kwon, Kyungmo Koo 외 20명~~conf/hpca/KwonKKLLJLJPSYCKWSKSKKL26
+AIHA~2025~c:aaai~~RILQ: Rank-Insensitive LoRA-Based Quantization Error Compensation for Boosting 2-Bit Large Language Model Accuracy~Geonho Lee, Janghwan Lee 외 5명~~conf/aaai/LeeLHKACC25
+AIHA~2025~c:iccv~~Enhancing Generalization in Data-Free Quantization via Mixup-Class Prompting~Jiwoong Park, Chaeun Lee 외 4명~~conf/iccv/ParkLCPHC25
+AIHA~2025~c:iccv~~Saliency-Aware Quantized Imitation Learning for Efficient Robotic Control~Seongmin Park, Hyungmin Kim 외 6명~~conf/iccv/ParkKKJYJOC25
+AIHA~2025~c:micro~~SkipReduce: (Interconnection) Network Sparsity to Accelerate Distributed Machine Learning~Hans Kasan, Dennis Abts 외 2명~~conf/micro/KasanAC025
+AIHA~2025~c:nips~~InfiniPot-V: Memory-Constrained KV Cache Compression for Streaming Video Understanding~Minsoo Kim, Kyuhong Shim 외 2명~~conf/nips/KimSCC25
+AIHA~2024~c:acl~~Improving Conversational Abilities of Quantized Large Language Models via Direct Preference Alignment~Janghwan Lee, Seongmin Park 외 4명~~conf/acl/LeePHKCC24
+AIHA~2024~c:emnlp~~InfiniPot: Infinite Context Processing on Memory-Constrained LLMs~Minsoo Kim, Kyuhong Shim 외 2명~~conf/emnlp/KimSCC24
+NIAI=2026|c:icpr||1,2025|c:nips||1
+NIAI~2026~c:icpr~~A Comparative Study of Adaptation Strategies for Time Series Foundation Models in Anomaly Detection~Miseon Park, Kijung Yoon~~conf/icpr/ParkY26
+NIAI~2025~c:nips~~Self-Supervised Discovery of Neural Circuits in Spatially Patterned Neural Responses with Graph Neural Networks~Kijung Yoon~~conf/nips/Yoon25

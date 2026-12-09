@@ -1,0 +1,166 @@
+{
+ "yonsei": {
+  "short": "연세대",
+  "full": "연세대학교",
+  "en": "Yonsei University",
+  "tag": "YONSEI",
+  "deptline": "첨단컴퓨팅학부·전기전자공학부(AI·컴퓨터 분야)",
+  "depts": {
+   "CS": "첨단컴퓨팅학부",
+   "EE": "전기전자공학부"
+  },
+  "coll": {
+   "첨단컴퓨팅학부": "인공지능융합대학",
+   "전기전자공학부": "공과대학"
+  },
+  "ph": "예: 지능형 시스템 연구실, 컴퓨터 비전, 교수 이름, World Model, LLM 서빙",
+  "pal": {
+   "main": "#003876",
+   "ink": "#001E45",
+   "soft": "#EDF2F8",
+   "line": "#CBD8EA",
+   "t2": "#8FA5C8",
+   "light": "#C2D0E6",
+   "on": "#E8EEF7",
+   "onb": "#98AFD3",
+   "ont": "#48608A",
+   "onh": "#DCE5F3",
+   "onhb": "#879FCB",
+   "onx": "#C6D3EA"
+  },
+  "shortnames": {
+   "HDI-DK": "HDI Lab (김대현)",
+   "HDI-BL": "HDI Lab (이봉신)",
+   "CVLab": "CV Lab",
+   "SoC": "SoC Lab"
+  },
+  "proc": {
+   "ASO": [
+    [
+     "2025",
+     "c:lctrts",
+     1
+    ]
+   ],
+   "HDI-BL": [
+    [
+     "2025",
+     "c:chi",
+     1
+    ]
+   ]
+  }
+ },
+ "skku": {
+  "short": "성균관대",
+  "full": "성균관대학교",
+  "en": "Sungkyunkwan University",
+  "tag": "SKKU",
+  "deptline": "소프트웨어융합대학·전자전기공학부(AI·컴퓨터 분야)",
+  "depts": {
+   "SW": "소프트웨어융합대학",
+   "EE": "전자전기공학부"
+  },
+  "coll": {
+   "소프트웨어융합대학": "",
+   "전자전기공학부": "정보통신대학"
+  },
+  "ph": "예: 자연어처리 연구실, 추천 시스템, 교수 이름, World Model, LLM 서빙",
+  "pal": {
+   "main": "#2E6B1E",
+   "ink": "#1B4212",
+   "soft": "#EFF6EA",
+   "line": "#CFE3C4",
+   "t2": "#9CC487",
+   "light": "#C6DFB8",
+   "on": "#EAF3E4",
+   "onb": "#A3C893",
+   "ont": "#4F7542",
+   "onh": "#DDEDD5",
+   "onhb": "#92BD80",
+   "onx": "#CCE2C1"
+  },
+  "shortnames": {
+   "Kweon": "Wonbin Kweon Lab",
+   "Seo": "Euiseong Seo Lab",
+   "Yeom": "Ikjun Yeom Lab",
+   "LeeES": "Eunseok Lee Lab",
+   "LeeJH": "Jee-Hyong Lee Lab",
+   "HeoJP": "Jae-Pil Heo Lab",
+   "WooSS": "Simon S. Woo Lab"
+  },
+  "proc": {
+   "WooSS": [
+    [
+     "2026",
+     "c:wdc",
+     1
+    ],
+    [
+     "2025",
+     "c:wdc",
+     1
+    ]
+   ],
+   "MONET": [
+    [
+     "2025",
+     "c:icuimc",
+     1
+    ],
+    [
+     "2024",
+     "c:icuimc",
+     1
+    ]
+   ]
+  }
+ },
+ "hanyang": {
+  "short": "한양대",
+  "full": "한양대학교",
+  "en": "Hanyang University",
+  "tag": "HANYANG",
+  "deptline": "컴퓨터소프트웨어학부·데이터사이언스학부·융합전자공학부(AI·컴퓨터 분야)",
+  "depts": {
+   "CS": "컴퓨터소프트웨어학부",
+   "DS": "데이터사이언스학부",
+   "EE": "융합전자공학부"
+  },
+  "coll": {},
+  "ph": "예: 빅데이터 사이언스 연구실, 컴퓨터 비전, 교수 이름, World Model, LLM 서빙",
+  "pal": {
+   "main": "#0E4A84",
+   "ink": "#082C52",
+   "soft": "#EDF3F9",
+   "line": "#CADBEC",
+   "t2": "#8AAAD0",
+   "light": "#C0D3EA",
+   "on": "#E7EFF8",
+   "onb": "#95B2D6",
+   "ont": "#476A90",
+   "onh": "#DBE7F4",
+   "onhb": "#84A6CF",
+   "onx": "#C4D6EC"
+  },
+  "shortnames": {
+   "DJKim": "Dong-Jin Kim Lab",
+   "Baik": "Sungyong Baik Lab",
+   "LeeKY": "Kyungyong Lee Lab",
+   "HongSN": "Songnam Hong Lab",
+   "SongYH": "Yong Ho Song Lab",
+   "ChangJH": "Joon-Hyuk Chang Lab",
+   "HYUDataLab": "HYU Data Lab",
+   "HCC": "HCC Lab"
+  },
+  "proc": {
+   "BigDAS": [
+    [
+     "2024",
+     "c:racs",
+     1
+    ]
+   ]
+  }
+ }
+}

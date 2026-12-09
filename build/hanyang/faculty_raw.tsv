@@ -1,0 +1,43 @@
+#id	ko	en	dept	labname	url	area
+SPLab	강수용	Soo-Yong Kang	CS	소프트웨어 플랫폼 연구실	https://splab.hanyang.ac.kr	소프트웨어 플랫폼, 시스템 소프트웨어
+CALab	권태수	Taesoo Kwon	CS	컴퓨터애니메이션 연구실	http://calab.hanyang.ac.kr	캐릭터 애니메이션, 물리 시뮬레이션
+KennyLab	김광욱	Kwanguk Kim	CS	인간-컴퓨터 상호작용 연구실	https://kennylab.hanyang.ac.kr	HCI, 가상현실, 디지털 헬스
+BigDAS	김상욱	Sang-Wook Kim	CS	빅데이터 사이언스 연구실	https://bigdas.hanyang.ac.kr	데이터 마이닝, 추천 시스템, 그래프
+NLPLab	김태욱	Taeuk Kim	CS	자연어처리 연구실	https://nlp.hanyang.ac.kr	자연어처리, 언어모델
+VILab	김태현	Tae Hyun Kim	CS	시각 지능 연구실	https://sites.google.com/view/lliger9	컴퓨터 비전, 영상 복원
+SWE	김윤호	Yunho Kim	CS	소프트웨어공학 연구실	https://swe.hanyang.ac.kr	소프트웨어 테스팅, 프로그램 분석
+MLLab	김은솔	Eun-Sol Kim	CS	기계학습 연구실	https://sites.google.com/view/hyumllab	기계학습, 멀티모달 학습
+DNALab	노미나	Mina Rho	CS	생물정보 소프트웨어공학 연구실	https://dna.hanyang.ac.kr	생물정보학, 유전체 분석
+AAIS	노영균	Yung-Kyun Noh	CS	지능시스템 연구실	https://aais.hanyang.ac.kr	기계학습 이론, 통계적 학습
+SecurityLab	박용수	Yongsu Park	CS	컴퓨터 보안 연구실	https://securitylab.hanyang.ac.kr	컴퓨터 보안, 암호
+MRLab	박종일	Jong-Il Park	CS	가상현실 연구실	https://mr.hanyang.ac.kr	가상·증강현실, 컴퓨터 비전
+AlgoLab	박희진	Heejin Park	CS	알고리즘 및 컴퓨터 이론 연구실	https://algorithm.hanyang.ac.kr	알고리즘, 문자열 처리
+BISLab	백은옥	Eunok Paek	CS	바이오인포매틱스 및 지능형시스템 연구실	https://bislab.hanyang.ac.kr	생물정보학, 단백체 분석
+OSDC	유민수	Minsoo Ryu	CS	운영체제 분산컴퓨팅 연구실	https://osdc.hanyang.ac.kr	운영체제, 분산 컴퓨팅
+ACS	윤원섭	Won-Seob Yoon	CS	가속 컴퓨터 시스템 연구실	https://acs.hanyang.ac.kr	가속기, 컴퓨터 시스템
+LRN	이성윤	Sungyoon Lee	CS	딥러닝학습추론지능 연구실	https://sites.google.com/view/sungyoon-lee/home	딥러닝 이론, 강건성
+CGR	이윤상	Yoonsang Lee	CS	컴퓨터그래픽스 & 로보틱스 연구실	https://cgrhyu.github.io	캐릭터 애니메이션, 로보틱스
+DCC	이춘화	Choonhwa Lee	CS	분산 및 클라우드 컴퓨팅 연구실	https://dcc.hanyang.ac.kr	분산·클라우드 컴퓨팅
+ArchLab	이헌준	Hunjun Lee	CS	컴퓨터구조 연구실	https://hunjunlee.github.io	컴퓨터 구조, AI 가속
+USecurity	임을규	Eul Gyu Im	CS	소프트웨어 보안 연구실	https://usecurity.hanyang.ac.kr	소프트웨어 보안, 악성코드 분석
+MediaSmith	장의선	Euee S. Jang	CS	디지털 미디어 연구실	https://mediasmithlab.hanyang.ac.kr/	비디오 코딩, 디지털 미디어
+CVLab	조동현	Donghyeon Cho	CS	컴퓨터비전 연구실	https://cvlab.hanyang.ac.kr/	컴퓨터 비전, 영상 생성
+SSLab	조영필	Yeongpil Cho	CS	시스템보안 연구실	https://sslab.hanyang.ac.kr	시스템 보안, 하드웨어 보안
+WM	조인휘	Inwhee Joe	CS	모바일 & 네트워크 융합 연구실	https://wm.hanyang.ac.kr	모바일 네트워크, IoT
+DILab	채동규	Dong-Kyu Chae	CS	데이터인텔리전스 연구실	https://dilab.hanyang.ac.kr	추천 시스템, 데이터 마이닝, 신뢰 AI
+AILab	최용석	Yong Suk Choi	CS	인공지능 연구실	https://ailab.hanyang.ac.kr	인공지능, 자연어처리
+MIR	최진식	Jinseok Choi	CS	모바일 인텔리전스 및 라우팅 연구실	https://mir.hanyang.ac.kr	모바일 네트워크, 라우팅
+DBLab	차재혁	Jaehyuk Cha	CS	데이터베이스 연구실	https://db.hanyang.ac.kr	데이터베이스, 데이터 처리
+HYUDataLab	김현준	Hyunjoon Kim	DS	HYU Data Lab	https://sites.google.com/view/hyudatalab	데이터 과학, 자연어처리, 추천 알고리즘
+DJKim	김동진	Dong-Jin Kim	DS	김동진 교수 연구실	https://sites.google.com/site/djkimcv	멀티모달 AI, 컴퓨터 비전, 언어모델
+Baik	백성용	Sungyong Baik	DS	백성용 교수 연구실	https://dsybaik-hy.github.io/	신뢰 가능한 AI, 멀티모달 AI, 컴퓨터 비전
+HCC	한경식	Kyungsik Han	DS	HCC Lab	http://hcc.hanyang.ac.kr/	HCI, 인간 중심 AI, 데이터 과학
+LeeKY	이경용	Kyungyong Lee	DS	이경용 교수 연구실	https://leeky.me/	클라우드 컴퓨팅, AI 플랫폼, 빅데이터 처리
+IMC	노영태	Youngtae Noh	DS	IMC Lab	https://imc.hanyang.ac.kr/	모바일 컴퓨팅, 디지털 헬스케어
+IDSL	김미숙	Misuk Kim	DS	IDSL	https://idsl.hanyang.ac.kr/	자연어처리, 데이터 마이닝, 기계학습
+HongSN	홍송남	Songnam Hong	EE	홍송남 교수 연구실	https://phdkim.net/professor/8666/info	기계학습, 최적화, 정보이론, 무선통신
+ESOC	정기석	Ki-Seok Chung	EE	ESOC Lab	https://app.rndcircle.io/lab/002dfacd-8f72-41e5-b24a-b68c07961ad9	딥러닝 알고리즘, 메모리 시스템, 모델 경량화
+SongYH	송용호	Yong Ho Song	EE	송용호 교수 연구실	https://phdkim.net/professor/3049/info	컴퓨터 시스템, 스토리지
+ChangJH	장준혁	Joon-Hyuk Chang	EE	장준혁 교수 연구실	https://app.rndcircle.io/lab/032ac636-f132-4d2b-b0b0-c49c91f2e48a	음성 인식·합성, 음향 신호처리
+AIHA	최정욱	Jungwook Choi	EE	AIHA Lab	https://jchoi-hyu.github.io	AI 알고리즘, 가속기 하드웨어, 성능 최적화
+NIAI	윤기중	Kijung Yoon	EE	NIAI Lab	https://kijungyoon.github.io/	뇌 영감 AI, 그래프 기계학습
