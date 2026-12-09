@@ -130,7 +130,7 @@ h2{{font-size:20px;font-weight:800;letter-spacing:-.02em;margin:0 0 14px}}
 .sch .row{{margin-top:auto;padding-top:18px;display:flex;justify-content:space-between;align-items:flex-end;gap:8px}}
 .sch .n{{font-size:14px;opacity:.9}}.sch .n b{{font-size:26px;font-weight:800;margin-right:2px}}
 .sch .go{{font-size:13.5px;font-weight:700;background:rgba(255,255,255,.16);border-radius:9px;padding:8px 12px;white-space:nowrap}}
-.sch .mark{{position:absolute;opacity:.13;pointer-events:none;user-select:none;right:20px;bottom:18px}}.mark[data-k=ku]{{height:240px;right:-10px;top:-44px;bottom:auto;opacity:.15}}.mark[data-k=kaist]{{width:min(168px,calc(100% - 100px));right:16px;bottom:20px}}.mark[data-k=snu]{{height:176px;right:-18px;top:-8px;bottom:auto;opacity:.14}}.mark[data-k=yonsei],.mark[data-k=skku],.mark[data-k=hanyang]{{height:176px;right:-18px;top:-8px;bottom:auto;opacity:.13}}.sch>span{{position:relative}}
+.sch .mark{{position:absolute;opacity:.13;pointer-events:none;user-select:none;right:20px;bottom:18px}}.mark[data-k=ku]{{height:240px;right:-10px;top:-44px;bottom:auto;opacity:.15}}.mark[data-k=kaist]{{width:min(168px,calc(100% - 100px));right:16px;bottom:20px}}.mark[data-k=snu]{{height:176px;right:-18px;top:-8px;bottom:auto;opacity:.14}}.mark[data-k=yonsei],.mark[data-k=skku],.mark[data-k=hanyang]{{height:176px;right:-18px;top:-8px;bottom:auto;opacity:.13}}.mark[data-k=skku]{{opacity:.3;mix-blend-mode:luminosity}}.sch>span{{position:relative}}
 .sch.wait{{border:1.5px dashed #D5D8DE;color:var(--ink3)}}
 .sch.wait .st{{margin-top:auto;font-size:13.5px;font-weight:600}}
 @media (hover:hover) and (pointer:fine){{.sch.on:hover{{transform:translateY(-3px)}}.sch.on:hover .go{{background:rgba(255,255,255,.26)}}}}

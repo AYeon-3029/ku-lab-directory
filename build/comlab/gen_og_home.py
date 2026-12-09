@@ -19,7 +19,7 @@ h1{{margin:58px 0 0;font-size:68px;line-height:1.16;font-weight:900;letter-spaci
 .c span{{position:absolute;right:22px;bottom:16px;font-size:20px;font-weight:500}}.c span em{{font-style:normal;font-size:40px;font-weight:900;margin-right:3px}}
 .c img{{position:absolute;opacity:.16}}
 .ku{{background:#A6192E}}.ka{{background:#0B4EA2}}.sn{{background:#012D84}}.ys{{background:#003876}}.sk{{background:#2E6B1E}}.hy{{background:#0E4A84}}
-.ku img{{height:250px;left:90px;top:-50px}}.ka img{{width:110px;left:22px;bottom:26px}}.sn img,.ys img,.sk img,.hy img{{height:170px;left:100px;top:6px}}
+.ku img{{height:250px;left:90px;top:-50px}}.ka img{{width:110px;left:22px;bottom:26px}}.sn img,.ys img,.sk img,.hy img{{height:170px;left:100px;top:6px}}.sk img{{opacity:.3;mix-blend-mode:luminosity}}
 </style></head><body>
 <div class="l"><div class="brand">{LOGO}<b>컴랩</b></div>
 <h1>어떤 연구실을<br>찾고 있나요?</h1>
