@@ -22,7 +22,7 @@ SCHOOLS = [
          dep='컴퓨터공학부, 데이터사이언스대학원, 전기·정보공학부'),
     dict(id='yonsei', name='연세대학교', short='연세대', c='#003876', soft='#EDF2F8', data='../yonsei/data.json', mark='yonsei_mark.png', mk='yonsei',
          dep='첨단컴퓨팅학부, 전기전자공학부'),
-    dict(id='skku', name='성균관대학교', short='성균관대', c='#2E6B1E', soft='#EFF6EA', data='../skku/data.json', mark='skku_mark.png', mk='skku',
+    dict(id='skku', name='성균관대학교', short='성균관대', c='#125347', soft='#EAF4F1', data='../skku/data.json', mark='skku_mark_mint.png', mk='skku',
          dep='소프트웨어융합대학, 전자전기공학부'),
     dict(id='hanyang', name='한양대학교', short='한양대', c='#0E4A84', soft='#EDF3F9', data='../hanyang/data.json', mark='hanyang_mark.png', mk='hanyang',
          dep='컴퓨터소프트웨어학부, 데이터사이언스학부, 융합전자공학부'),
@@ -130,7 +130,7 @@ h2{{font-size:20px;font-weight:800;letter-spacing:-.02em;margin:0 0 14px}}
 .sch .row{{margin-top:auto;padding-top:18px;display:flex;justify-content:space-between;align-items:flex-end;gap:8px}}
 .sch .n{{font-size:14px;opacity:.9}}.sch .n b{{font-size:26px;font-weight:800;margin-right:2px}}
 .sch .go{{font-size:13.5px;font-weight:700;background:rgba(255,255,255,.16);border-radius:9px;padding:8px 12px;white-space:nowrap}}
-.sch .mark{{position:absolute;opacity:.13;pointer-events:none;user-select:none;right:20px;bottom:18px}}.mark[data-k=ku]{{height:240px;right:-10px;top:-44px;bottom:auto;opacity:.15}}.mark[data-k=kaist]{{width:min(168px,calc(100% - 100px));right:16px;bottom:20px}}.mark[data-k=snu]{{height:176px;right:-18px;top:-8px;bottom:auto;opacity:.14}}.mark[data-k=yonsei],.mark[data-k=skku],.mark[data-k=hanyang]{{height:176px;right:-18px;top:-8px;bottom:auto;opacity:.13}}.mark[data-k=skku]{{opacity:.22;filter:brightness(0) invert(1)}}.sch>span{{position:relative}}
+.sch .mark{{position:absolute;opacity:.13;pointer-events:none;user-select:none;right:20px;bottom:18px}}.mark[data-k=ku]{{height:240px;right:-10px;top:-44px;bottom:auto;opacity:.15}}.mark[data-k=kaist]{{width:min(168px,calc(100% - 100px));right:16px;bottom:20px}}.mark[data-k=snu]{{height:176px;right:-18px;top:-8px;bottom:auto;opacity:.14}}.mark[data-k=yonsei],.mark[data-k=skku],.mark[data-k=hanyang]{{height:176px;right:-18px;top:-8px;bottom:auto;opacity:.13}}.mark[data-k=skku]{{opacity:.16;height:236px;right:-44px;top:-30px}}.sch>span{{position:relative}}
 .sch.wait{{border:1.5px dashed #D5D8DE;color:var(--ink3)}}
 .sch.wait .st{{margin-top:auto;font-size:13.5px;font-weight:600}}
 @media (hover:hover) and (pointer:fine){{.sch.on:hover{{transform:translateY(-3px)}}.sch.on:hover .go{{background:rgba(255,255,255,.26)}}}}
@@ -170,7 +170,7 @@ footer a{{text-decoration:underline}}
 @media (max-width:680px){{
   .wrap{{padding:0 16px}}.find{{padding-top:7vh}}.sub{{font-size:15px}}
   #q{{height:54px;font-size:16px}}
-  .block{{margin-top:52px}}.schools{{grid-template-columns:1fr 1fr;gap:10px}}.sch{{min-height:150px;padding:18px 16px 16px}}.sch .big{{font-size:19px}}.sch .dep{{display:none}}.mark[data-k=ku]{{height:196px;right:-12px;top:-38px;bottom:auto}}.mark[data-k=kaist]{{width:min(112px,calc(100% - 80px));right:12px;bottom:18px}}.mark[data-k=snu]{{height:128px;right:-14px;top:-4px;bottom:auto}}.mark[data-k=yonsei],.mark[data-k=skku],.mark[data-k=hanyang]{{height:128px;right:-14px;top:-4px;bottom:auto}}.sch .go{{display:none}}.news a{{grid-template-columns:auto 1fr;}}.news time{{grid-column:1/-1}}
+  .block{{margin-top:52px}}.schools{{grid-template-columns:1fr 1fr;gap:10px}}.sch{{min-height:150px;padding:18px 16px 16px}}.sch .big{{font-size:19px}}.sch .dep{{display:none}}.mark[data-k=ku]{{height:196px;right:-12px;top:-38px;bottom:auto}}.mark[data-k=kaist]{{width:min(112px,calc(100% - 80px));right:12px;bottom:18px}}.mark[data-k=snu]{{height:128px;right:-14px;top:-4px;bottom:auto}}.mark[data-k=yonsei],.mark[data-k=skku],.mark[data-k=hanyang]{{height:128px;right:-14px;top:-4px;bottom:auto}}.mark[data-k=skku]{{height:170px;right:-36px;top:-22px}}.sch .go{{display:none}}.news a{{grid-template-columns:auto 1fr;}}.news time{{grid-column:1/-1}}
   .res a{{padding:13px 14px}}
   .two{{grid-template-columns:1fr;gap:44px}}#ask{{grid-template-columns:1fr}}
 }}

@@ -17,7 +17,7 @@ p{{margin:44px 0 0;font-size:36px;font-weight:700;line-height:1.35}}p span{{colo
 import json
 C = json.load(open('/home/claude/work/schools_x.json'))
 jobs = []
-for s, light in [('yonsei','#C2D0E6'),('skku','#C6DFB8'),('hanyang','#C0D3EA')]:
+for s, light in [('yonsei','#C2D0E6'),('skku','#B9DCD2'),('hanyang','#C0D3EA')]:
     c = C[s]; n = len(json.load(open(f'/home/claude/work/{s}/data.json'))['labs'])
     jobs.append((f'/home/claude/work/{s}/site/og.png', page(c['pal']['main'], c['pal']['ink'], light, c['pal']['line'], f"$ 컴랩 · {c['en'].upper()}", f"컴랩 · {c['short']}",
                  f"{c['short']} 컴퓨터·AI 연구실 <span>{n}곳</span>, 한 번에 찾아보기", '연구 분야별 탐색 · 2024–26 논문 실적(T1/T2) · dblp 기준', list(c['depts'].values()))))
